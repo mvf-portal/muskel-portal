@@ -2405,7 +2405,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "4. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "4. Dez. 2026, 05:26 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2416,6 +2416,24 @@ const STUDIES = [
     sum:"Systematische Übersichtsarbeit mit Metaanalyse zu Exoskeletten bei Arbeitsunfähigkeit durch muskuloskelettale Erkrankungen bei Erwachsenen mit körperlichen Einschränkungen.",
     result:"Sechs Studien eingeschlossen. Rückenstützexoskelette reduzierten wahrgenommene Schmerzintensität um etwa einen Punkt auf 0-10-Skala bei leicht bis mittelgradigen Kreuzschmerzen; Analysen zu Unbehagen, Muskelaktivität und Kinematik zeigten keine signifikanten Unterschiede. Langzeiteffekte und klinische Relevanz unklar.",
     transfer:"Deutschland, vergleichbare Arbeitsschutzbestimmungen; Evidenzgrad 3–4, begrenzte Aussagekraft für Praxis."
+  },
+  {
+    journal:"Int J Rheum Dis", year:"2026", pmid:"43130018",
+    author:"Hu X et al.", pubdate:"Dez. 2026",
+    added:"03.12.2026",
+    title:"Strukturschäden ohne Schmerz sagen Funktionsverlust und Knie-Prothese voraus",
+    sum:"Landmark-Analyse; 4.032 OAI-Teilnehmer; Pain-Radiographic-Zustände über 48 Monate (0–48 M.) klassifiziert; Follow-up-Outcomes 72–96 Monate.",
+    result:"Vier Kurse identifiziert: konkordant niedrige Last (43,3%), intermediär-dominant (34,8%), struktur-dominant diskordant (16,5%), konkordant hohe Last (5,4%). Struktur-dominant Diskordante zeigten bei 96 Monaten höhere WOMAC-Scores (15,5 vs. 13,0) und höhere Risiken für klinisch bedeutsamen Funktionsverlust (27,0%) und Knie-Wechseloperation (9,4%) als intermediär-Dominante. Konkordant hochgradig: CMFD-Risiko 37,2%, TKR 21,2%.",
+    transfer:"USA-Kohortenstudie, aber Phänomen universell; Ergebnis wichtig für deutsche NVL-Kreuzschmerz-Strategie zur Zurückhaltung bei rein struktureller Indikation."
+  },
+  {
+    journal:"J Sports Sci Med", year:"2026", pmid:"43129333",
+    author:"Zhang Z et al.", pubdate:"01.12.2026",
+    added:"03.12.2026",
+    title:"Wochenend-Sportler bekommen Arthrose nicht häufiger als Regelmäßige",
+    sum:"Prospektive Kohortenstudie mit 83.386 Teilnehmern aus UK Biobank; Accelerometer-Daten; Follow-up 7,9 Jahre; 8.130 Arthrose-Fälle.",
+    result:"Verglichen mit Inaktiven zeigten beide regelmäßig aktive und \"Wochenend-Krieger\"-Muster (≥150 min/Woche in 1–2 Tagen) niedrigeres Arthrose-Risiko (HR 0,889 bzw. 0,894). Zwischen Wochenend-Kriegern und regelmäßig Aktiven kein signifikanter Unterschied (HR 1,031). Konzentrierte Aktivität an 1–2 Tagen bietet Arthrose-Prävention vergleichbar mit verteiltem Training.",
+    transfer:"UK-Daten, übertragbar auf deutsche Bevölkerung mit ähnlichem Aktivitätsmuster und Risikoprofil."
   },
   {
     journal:"Syst Rev", year:"2026", pmid:"43127559",
@@ -2436,22 +2454,13 @@ const STUDIES = [
     transfer:"Deutsche Registeranalyse, direkt auf deutsches Versorgungssystem übertragbar; AOK-Versichertendaten repräsentativ."
   },
   {
-    journal:"J Sports Sci Med", year:"2026", pmid:"43129333",
-    author:"Zhang Z et al.", pubdate:"01.12.2026",
-    added:"03.12.2026",
-    title:"Wochenend-Sportler bekommen Arthrose nicht häufiger als Regelmäßige",
-    sum:"Prospektive Kohortenstudie mit 83.386 Teilnehmern aus UK Biobank; Accelerometer-Daten; Follow-up 7,9 Jahre; 8.130 Arthrose-Fälle.",
-    result:"Verglichen mit Inaktiven zeigten beide regelmäßig aktive und \"Wochenend-Krieger\"-Muster (≥150 min/Woche in 1–2 Tagen) niedrigeres Arthrose-Risiko (HR 0,889 bzw. 0,894). Zwischen Wochenend-Kriegern und regelmäßig Aktiven kein signifikanter Unterschied (HR 1,031). Konzentrierte Aktivität an 1–2 Tagen bietet Arthrose-Prävention vergleichbar mit verteiltem Training.",
-    transfer:"UK-Daten, übertragbar auf deutsche Bevölkerung mit ähnlichem Aktivitätsmuster und Risikoprofil."
-  },
-  {
-    journal:"Int J Rheum Dis", year:"2026", pmid:"43130018",
-    author:"Hu X et al.", pubdate:"Dez. 2026",
-    added:"03.12.2026",
-    title:"Strukturschäden ohne Schmerz sagen Funktionsverlust und Knie-Prothese voraus",
-    sum:"Landmark-Analyse; 4.032 OAI-Teilnehmer; Pain-Radiographic-Zustände über 48 Monate (0–48 M.) klassifiziert; Follow-up-Outcomes 72–96 Monate.",
-    result:"Vier Kurse identifiziert: konkordant niedrige Last (43,3%), intermediär-dominant (34,8%), struktur-dominant diskordant (16,5%), konkordant hohe Last (5,4%). Struktur-dominant Diskordante zeigten bei 96 Monaten höhere WOMAC-Scores (15,5 vs. 13,0) und höhere Risiken für klinisch bedeutsamen Funktionsverlust (27,0%) und Knie-Wechseloperation (9,4%) als intermediär-Dominante. Konkordant hochgradig: CMFD-Risiko 37,2%, TKR 21,2%.",
-    transfer:"USA-Kohortenstudie, aber Phänomen universell; Ergebnis wichtig für deutsche NVL-Kreuzschmerz-Strategie zur Zurückhaltung bei rein struktureller Indikation."
+    journal:"Sportverletz Sportschaden", year:"2026", pmid:"43112875",
+    author:"Jahn J et al.", pubdate:"30.11.2026",
+    added:"30.11.2026",
+    title:"Segmentale Stabilisierung bei Kreuzschmerz: Kurzfristige Schmerzreduktion, keine Überlegenheit gegenüber allgemeinem Training",
+    sum:"Narrative Übersichtsarbeit zu Segmentalem Stabilisierungstraining (SST) bei nicht-spezifischem Kreuzschmerz basierend auf systematischer Literatursuche in PubMed, CINAHL, PEDro und Cochrane Library (1990–2025).",
+    result:"SST reduziert kurzfristig Schmerz und funktionelle Einschränkungen. Eine konsistente Überlegenheit gegenüber allgemeinen Kräftigungsprogrammen wurde nicht nachgewiesen. Subgruppen mit nachgewiesener segmentaler Dysfunktion oder motorischen Kontrolldefiziten profitieren besonders. Langzeitdaten und Alltagstransferierbarkeit sind begrenzt.",
+    transfer:"Deutsche Klinikdaten, Nationale VersorgungsLeitlinie Kreuzschmerz berücksichtigen"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2466,7 +2475,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "03.12.2026";
+const ZUL_STAND = "04.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
