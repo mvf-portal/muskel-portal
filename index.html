@@ -2405,62 +2405,71 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "9. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "10. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Osteoporos Int", year:"2026", pmid:"43153008",
-    author:"Deutch MR et al.", pubdate:"08.12.2026",
+    journal:"Neurosurg Rev", year:"2026", pmid:"43158770",
+    author:"Scarsbrook MW et al.", pubdate:"09.12.2026",
+    added:"09.12.2026",
+    title:"Frühe Aktivitätserholung nach endoskopischer Spinalen Dekompression prognostiziert bessere Funktion",
+    sum:"Bei älteren Patienten mit Spinalkanalstenose wurde untersucht, ob die Rückkehr zu Baseline-Aktivität (gemessen per Smartphone-Schritte) nach endoskopischer Dekompression mit dem 6-Monats-Outcome (Oswestry Disability Index) verbunden ist.",
+    result:"84 Patienten, 51 mit 6-Monats-Follow-up: Jede 10%-Steigerung der Aktivität in Woche 2 war mit 0,51-Punkt-Reduktion des Disability Index assoziiert (95%-KI −0,89 bis −0,13; p=0,010). Patienten in der niedrigsten Aktivitätsquartile nach Woche 2 hatten deutlich höhere Disability-Werte als die höchste Quartile (14,2 vs. 8,4).",
+    transfer:"USA-Daten; passive Aktivitätsmessung objektiviert Rekonvaleszenzrisiko, in Deutschland anwendbar."
+  },
+  {
+    journal:"Arthritis Care Res (Hoboken)", year:"2026", pmid:"43156171",
+    author:"Jevnikar BE et al.", pubdate:"09.12.2026",
+    added:"09.12.2026",
+    title:"Tägliche Schritte sinken um ≥1000 vor Kniearthrose-Diagnose",
+    sum:"Retrospektive Matched-Cohort-Studie mit Fitbit-Daten und elektronischen Krankenakten: 883 Patienten mit Kniearthrose wurden 3:1 zu 2511 Kontrollen nach Alter und Geschlecht gematcht; Schwelle ≥1000 Schritte/Tag Rückgang vom Baseline.",
+    result:"41,6% der Kniearthrose-Gruppe vs. 30,2% der Kontrollen erlebten ≥1000-Schritt-Rückgang, assoziiert mit höherer Wahrscheinlichkeit für Kniearthrose (OR 1,73; p=0,003; adjustiert OR 1,70; p=0,006). Assoziation wurde signifikant 3 Monate vor Indexdatum (OR 1,62; FDR-adjustiert p=0,039) und persistierte am Indexdatum (OR 1,73; FDR-adjustiert p=0,026). Längsschnitt zeigte 457 Schritte/Tag größeren Rückgang bei Arthrose (95%-KI 281–632; p&lt;0,001).",
+    transfer:"USA-Daten; Consumer-Wearables als objektive Messgeräte für funktionalen Verfall vor Diagnose."
+  },
+  {
+    journal:"Cardiovasc Intervent Radiol", year:"2026", pmid:"43155208",
+    author:"Taheri Amin A et al.", pubdate:"08.12.2026",
     added:"08.12.2026",
-    title:"Herzinsuffizienz hemmt Osteoporosebehandlung nach Hüftfraktur: Behandlungs-Paradoxon in Dänemark",
-    sum:"Kohortenstudie von 57.887 Patienten ≥65 J. mit Hüftfraktur 2010–2020: Ist Herz-Kreislauf-Erkrankung mit verzögerter oder ausbleibender Osteoporosemedikation assoziiert, unabhängig von Mortalität?",
-    result:"12-Monats-Initiierungsrate ohne KVE 21,0 %, mit Herzinsuffizienz nur 12,2 %; mit Hypertonie 17,3 %. Mortalitätsrisiko bei Herzinsuffizienz 43,2 % (12 Monate). Relative Behandlungslücke auch nach Langzeitverlauf persistent.",
-    transfer:"Nordeuropäisches Versicherungssystem, Datengrundlage Registerstudien, direkt auf deutsches Versorgungs-Setting übertragbar"
+    title:"Geniculare Arterien-Embolisation bei Kniearthrose: resorbierbare Kügelchen nicht unterlegen",
+    sum:"Prospektive nicht-randomisierte Studie bei 150 Patienten mit therapieresistenter Kniearthrose: Vergleich permanenter (TAGM) vs. schnell resorbierbarer (RRGM) Gelatin-Mikrokügelchen bei genicularer Embolisation; Endpunkt minimale klinisch relevante Differenz (MCID) in KOOS-Pain.",
+    result:"79% (118/150) erreichten MCID bei Nachverfolgung; RRGM nicht unterlegen (Differenz −2,7%; unteres 95%-KI −13,7%). Bei 12 Monaten MCID in 58% (87/150) ohne Gruppenunterschiede (p&gt;0,99). Bei 12 Monaten KOOS-Pain-Verbesserung größer mit TAGM (Median 16,7 vs. 13,9), ebenso Aktivitäten des täglichen Lebens, Lebensqualität, NRS. Hautverfärbung: 67% (TAGM) vs. 24% (RRGM) (p&lt;0,001).",
+    transfer:"Deutsche Kliniken; invasive Option für Therapieversager, Langzeitsicherheit noch unklar."
   },
   {
-    journal:"Knee Surg Sports Traumatol Arthrosc", year:"2026", pmid:"43147119",
-    author:"Giorgino R et al.", pubdate:"07.12.2026",
-    added:"07.12.2026",
-    title:"Gonarthrose weltweit: Fälle steigen bis 2050 um 75 Prozent, frühe Diagnose schwierig",
-    sum:"Narrative Übersichtsarbeit zum globalen Versorgungsauftrag bei Kniegelenksarthrose mit Fokus auf Epidemiologie, diagnostische Grenzen und den Übergang zu Screening vor radiologischen Veränderungen.",
-    result:"Weltweit 595 Millionen Menschen 2020 mit Arthrose (alle Lokalisationen), Knie am häufigsten. Projektion: +75 % bis 2050. Biologische, funktionelle und strukturelle Veränderungen können radiologische Befunde um Jahre vorausgehen; klinischer Nutzen früherer Erkennung noch ungeklärt.",
-    transfer:"Internationale Übersicht, wichtig für deutsche Versorgungsplanung bei steigender Prävalenz"
-  },
-  {
-    journal:"J Orthop Surg Res", year:"2026", pmid:"43145484",
-    author:"Migliorini F et al.", pubdate:"06.12.2026",
-    added:"06.12.2026",
-    title:"Valgus-Knieskelette häufiger mit Constraint-Liners versorgt, aber keine besseren Alignmentziele erreicht",
-    sum:"Propensity-Score-Matching-Analyse von 1.342 Knie-Endoprothesen: 48 mit Constraint-Condylar-Liner vs. 1.294 Standard-Liners; Vergleich präoperativer CPAK-Phänotypen und postoperativer Alignment-Parameter.",
-    result:"CPAK-III-Phänotyp bei Constraint-Patienten überrepräsentiert (35,4 % vs. 10,5 %; p&lt;0,001), CPAK-II unterrepräsentiert (4,2 % vs. 23,3 %). Nach Matching keine signifikanten Unterschiede in postoperativen radiologischen Parametern (p≥0,2); OP-Zeit länger (104 vs. 83 min; p&lt;0,001).",
-    transfer:"Deutsche Klinikdaten, Mindestmengen-Setting, Endoprothetikzentren-Standard"
-  },
-  {
-    journal:"Medicine (Baltimore)", year:"2026", pmid:"43150513",
-    author:"Xie L et al.", pubdate:"04.12.2026",
+    journal:"Lupus Sci Med", year:"2026", pmid:"43154633",
+    author:"Dyball S et al.", pubdate:"08.12.2026",
     added:"08.12.2026",
-    title:"Osteoporosebehandlung nach Rotatorenmanschetten-OP: Weniger Risse, bessere Funktion bei älteren Patienten",
-    sum:"Retrospektive Kohortenstudie: 120 ältere Patienten (T-Score ≤−2,5) nach arthroskopischer Rotatorenmanschetten-Repair; Vergleich postoperative Kalzium + Vitamin D + Alfacalcidol + Alendronat (n=58) vs. keine Therapie (n=62); Heilung, Schmerz, Funktion 12 Monate.",
-    result:"Strukturelle Heilung 89,7 % vs. 74,2 % (p=0,029). Reosteotomie 10,3 % vs. 25,8 % (p=0,029); auch nach Anpassung auf Riss-Größe signifikant (OR 0,31; 95%-KI 0,11–0,91). VAS-Score 3–6 Mo. 0,58–0,66 Punkte besser; ASES-Punkte +6,5.",
-    transfer:"China, aber auf osteoporotische ältere Patienten in Deutschland direkt anwendbar, keine Besonderheiten des Gesundheitssystems"
+    title:"Lupus-Versorgung weltweit: GC-Dosierung heterogen, Harmonisierung fehlt",
+    sum:"Internationale Online-Befragung von 501 Rheumatolog:innen aus 54 Ländern (269 Europa, 232 außerhalb) zur GC-Praxis bei systemischem Lupus erythematodes; Vergleich der Dosisauswahl, Erhaltungsziele und Ausschleichstrategien.",
+    result:"Gewichtsbasierte GC-Dosierung häufiger als Fixdosis (63,5% vs. 36,5%), besonders außerhalb Europas (76,8% vs. 52,2%; p&lt;0,001). Milde Schübe: 36,6% wählten 0,1 mg/kg oder 5–10 mg, 23% gaben keine GC. Moderate Schübe: 40% nutzen 0,25–0,3 mg/kg oder 15–20 mg. Schwere Schübe: 76,5% IV-Puls; Europäer bevorzugen 500 mg, Nicht-Europäer 1000 mg (p&lt;0,001). Ausschleichziel meist 5 mg/day (55,3%).",
+    transfer:"Globale Umfrage; Ergebnis zeigt Mangel an expliziter, umsetzbarer Leitlinie für Deutschland."
   },
   {
-    journal:"J Cachexia Sarcopenia Muscle", year:"2026", pmid:"43128235",
-    author:"Ziegeler K et al.", pubdate:"Dez. 2026",
-    added:"03.12.2026",
-    title:"MRT-Texturanalyse verbessert Muskelkraft-Prognose nicht über Volumen hinaus",
-    sum:"Radiomics-Studie an 2.867 Osteoarthritis-Initiative-Teilnehmern: Kann KI-gestützte Textur-Indizes aus T1-MRT die Vorhersage von Knie-Extension und -Flexionskraft verbessern, wenn bereits Volumen und Myosteatose-Marker bekannt sind?",
-    result:"Adjusted R² für Quadriceps-Kraft 0,406 (Modell 1: Alter/Geschlecht/BMI/Volumen), ohne Verbesserung durch Texturindex (p=0,56) oder IMAT (p=0,75). Texturindex korrelierte stark mit Volumen (r=0,90), war daher redundant.",
-    transfer:"USA-Kohorte, Methoden übertragbar, zeigt Grenzen von Radiomics in der Routinepraxis"
+    journal:"Front Immunol", year:"2026", pmid:"43157186",
+    author:"Dhrif O et al.", pubdate:"24.11.2026",
+    added:"09.12.2026",
+    title:"Riesenzellarteriitis: Treat-to-Target mit Tocilizumab und JAK-Inhibitoren",
+    sum:"Narratives Review zur Pathogenese der Riesenzellarteriitis und zur Evidenz für GC-sparende Therapien, insbesondere Tocilizumab und upadacitinib, mit Vorschlag einer Treat-to-Target-Strategie.",
+    result:"Tocilizumab bleibt Referenztherapie mit kürzeren GC-Regimen. Upadacitinib (JAK-Hemmer) war in SELECT-GCA wirksam, aber 2-Jahres-Daten zeigten Flares nach Absetzen. Secukinumab (IL-17A-Blockade) war in Phase-2-Studie TitAIN wirksam, verfehlte aber Primärendpunkt in Phase-3-GCAptAIN. Strategie: Risikostratifizierung, vordefinierte GC-Ziele, Definition therapierefraktärer Fälle.",
+    transfer:"Französische Fachgruppe; Treat-to-Target-Rahmen übertragbar auf deutsches Versorgungssystem."
   },
   {
-    journal:"Brain Spine", year:"2026", pmid:"43152000",
-    author:"Voelker A et al.", pubdate:"26.11.2026",
-    added:"08.12.2026",
-    title:"Osteoporosebehandlung bei Halswirbelfrakturen: 93 % der älteren Patienten unterversorgt",
-    sum:"Prospektive Kohortenstudie an 59 Patienten ≥65 Jahren mit Halswirbelsäulen-Fragilitätsfrakturen zur Erfassung der Osteoporosebehandlung vor Fraktur nach DVO-Leitlinie 2023.",
-    result:"Nur 6,8 % (4/59) erhielten spezifische Osteoporosemedikamente, während 93,2 % (55/59) Behandlungskriterien erfüllten. Kalzium-/Vitamin-D-Supplementation stieg mit Komorbiditäten (p=0,001), spezifische Therapie blieb konstant niedrig.",
-    transfer:"Deutsche Klinikdaten, direkte Anwendung der DVO-Leitlinie 2023 auf identifizierten Risikogruppe"
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43155741",
+    author:"Gigengack T et al.", pubdate:"17.09.2026",
+    added:"09.12.2026",
+    title:"Bundled Payment für Hüft- und Knie-Endoprothesen: 3% Kostensenkung ohne Qualitätsverlust",
+    sum:"Difference-in-Differences-Analyse niederländischer Versicherungsdaten 2015–2019: 20 teilnehmende Krankenhäuser (9960 Patienten) vs. 34 Kontrollen (9147 Patienten) nach Einführung eines Bundled-Payment-Programms für Hüft- und Knie-TEP mit Risikoteilung.",
+    result:"Ausgaben pro Episode wuchsen 268 € weniger in Interventionskrankenhäusern (p=0,039), Reduktion 3%. Getrieben durch niedrigere DRG-Preise (−240 €; p=0,039). Keine signifikanten Unterschiede bei Komplikationsraten (OR 1,01; p=0,951) oder Ressourcennutzung. Modest Volume-Increase (OR 1,09; p=0,013).",
+    transfer:"Niederlande, vergleichbares Versicherungssystem; Bundled Payment spart Kosten ohne Sicherheit zu gefährden."
+  },
+  {
+    journal:"J Orthop Surg Res", year:"2026", pmid:"43155805",
+    author:"Mosleh M et al.", pubdate:"09.09.2026",
+    added:"09.12.2026",
+    title:"Robotergestützte Knie-Endoprothese: bessere Ausrichtung, keine klinische Überlegenheit",
+    sum:"Metaanalyse von 31 RCTs mit 4086 Patienten verglich robotergestützte (RTKA) versus konventionelle (CTKA) Knie-Totalendoprothesen hinsichtlich radiographischer Ausrichtung und klinischer Ergebnisse.",
+    result:"RTKA reduzierte HKA-Abweichung um 0,83° (95%-KI −1,06 bis −0,60) und HKA-Ausreißer (RR 0,35; 95%-KI 0,25–0,47). Patient-reported Outcomes, Funktion und Nebenwirkungen waren vergleichbar. RTKA war mit 20,85 min längerer OP-Zeit assoziiert (95%-KI 14,55–27,16). Blutung, Krankenhausaufenthalt und Nebenwirkungen unterschieden sich nicht.",
+    transfer:"Deutsche Kliniken mit Mindestmengen-Zertifizierung; technische Präzision ohne klinischen Zusatznutzen."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2485,7 +2494,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "09.12.2026";
+const NEWS_STAND = "10.12.2026";
 const NEWS = [
   {titel:"DMP Rheumatoide Arthritis aktualisiert: Rheuma-Liga fordert Verträge", datum:"2026-12-03", url:"https://www.monitor-versorgungsforschung.de/news/dmp-rheumatoide-arthritis-aktualisiert-rheuma-liga-fordert-vertraege/"},
   {titel:"Höchststand bei dokumentierten Eingriffen: EPRD legt Jahresbericht vor", datum:"2026-10-26", url:"https://www.monitor-versorgungsforschung.de/news/hoechststand-bei-dokumentierten-eingriffen-eprd-legt-jahresbericht-vor/"},
