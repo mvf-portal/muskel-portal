@@ -1,12 +1,18 @@
 {
  "hub": "Knowledge-Hub Muskuloskelettale Erkrankungen",
  "domain": "muskel.m-vf.de",
- "datum": "2026-12-15",
+ "datum": "2026-12-16",
  "stand": "gestoppt",
- "titel": "MVF Muskuloskelettal-Newsletter 15.12.2026",
- "betreff": "Neueste Studien - Muskuloskelettale Erkrankungen – 11. Dezember 2026 bis 15. Dezember 2026",
+ "titel": "MVF Muskuloskelettal-Newsletter 16.12.2026",
+ "betreff": "Neueste Studien - Muskuloskelettale Erkrankungen – 12. Dezember 2026 bis 16. Dezember 2026",
  "anzahl": 25,
  "pmids": [
+  "43191837",
+  "43189366",
+  "43188308",
+  "43187179",
+  "43186244",
+  "43173556",
   "43182795",
   "43182572",
   "43180641",
@@ -25,26 +31,20 @@
   "43172299",
   "43172230",
   "43172164",
-  "43171073",
-  "43171010",
-  "43168462",
-  "43167724",
-  "43167435",
-  "43166821",
-  "43164652"
+  "43171073"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100610",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100633",
  "termin_utc": null,
  "empfaenger": 0,
- "listengroesse": 5843,
+ "listengroesse": 5844,
  "beanstandungen": [
   "das Empfaengersegment ist leer - niemand wuerde die Ausgabe bekommen"
  ],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 50,
-  "pool": 53,
+  "bekannt": 44,
+  "pool": 52,
   "gewaehlt": 6,
   "neu": 6
  },
