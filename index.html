@@ -2405,62 +2405,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "18. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "19. Dez. 2026, 05:02 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"RMD Open", year:"2026", pmid:"43198994",
-    author:"Tur C et al.", pubdate:"16.12.2026",
-    added:"16.12.2026",
-    title:"Ultraschall-gesteuerte Lymphknoten-Biopsie in der Rheumatologie ist sicher praktizierbar",
-    sum:"Beobachtungsstudie mit 87 Patienten mit verschiedenen Autoimmunerkrankungen unter B-Zell-depletierender Therapie, die sich in Spezialistenpraxis ultraschall-gesteuerten Leistenlymp­hknoten-Biopsien unterzogen.",
-    result:"160 Lymphknoten-Proben von 87 Patienten wurden gewonnen. Schmerzen während des Verfahrens blieben mild (Peak bei lokaler Anästhesie). Nur milde, selbstlimitierende Nebenwirkungen (meist lokale Hämatome), keine schweren Ereignisse. Präprozedur-Angst sank signifikant bei Wiederholungsbiopsien. Erfolgsquote 98%, nur 3/160 (2%) nicht-aussagekräftige Proben. Histopathologische Bestätigung von Lymphknotengewebe auch bei kompletter B-Zell-Depletion gelang.",
-    transfer:"Deutsche Spezialistenpraxis; methodisch validiert, ermöglicht Tissue-Assessment für Therapieentwicklung"
+    journal:"Pain Pract", year:"2027", pmid:"43204609",
+    author:"Heikkala E et al.", pubdate:"Jan. 2027",
+    added:"17.12.2026", doi:"10.1111/papr.70243",
+    pubtype:["Journal Article"], errata:[],
+    title:"ROPS-Screening identifiziert andere Risikogruppen als etablierte MSK-Vorhersage-Tools",
+    sum:"Vergleich des neuen Risk-of-Pain-Spreading-Screening mit STarT Back Tool und Örebro-Fragebogen bei 3.301–4.276 Probanden aus Finnlands Geburtskohorte 1966 (Alter 46 Jahre).",
+    result:"Spearman-Korrelation zwischen ROPS und STarT Back: 0,24 (95%-KI 0,20–0,27); ROPS und ÖMPSQ-SF: 0,28 (0,25–0,31). Prozentuale Übereinstimmung 75 % bzw. 77 %. Cohens Kappa deutete schlechte Übereinstimmung an (0,22 bzw. 0,30), Gwet's AC1 aber gute (0,71–0,73). Konkordanz vor allem durch Identifikation von Niedrig-Risiko-Patienten getrieben.",
+    transfer:"Finnische bevölkerungsbasierte Kohorte, Methoden auf deutsches Screening übertragbar"
   },
   {
-    journal:"Acta Orthop", year:"2026", pmid:"43182797",
-    author:"Syrikas I et al.", pubdate:"14.12.2026",
-    added:"14.12.2026",
-    title:"Vorgängige Knieosteotomie beeinträchtigt Outcome nach Knie-Endoprothese nicht",
-    sum:"Register-Studie mit 5.625 schwedischen Patienten, die vor oder ohne frühere Kniegelenks-Operation eine Knieendoprothese erhielten, verglich Patient-Reported Outcomes 1 Jahr nach Operation.",
-    result:"KOOS-12-Gesamtscore nach 1 Jahr unterschied sich nicht wesentlich zwischen Patienten mit (n=460) und ohne (n=920) vorgängiger Osteotomie (Mittelwertdifferenz -0,9, 95%-KI -2,8 bis 1,4). EQ-5D-3L-Index war vergleichbar (Differenz 0,01, KI -0,01 bis 0,03). Zufriedenheit lag bei 76% vs. 80%, mäßige bis starke Schmerzen bei 20% in beiden Gruppen. Praxisrelevanz: Frühere knochensparende Verfahren sind kein Grund, bei später notwendiger Endoprothese schlechtere Outcomes zu erwarten.",
-    transfer:"Schwedischer Registervergleich mit nationalen Qualitätsindikatoren; übertragbar auf deutsche Versorgung mit Registernutzung"
+    journal:"Eur J Phys Rehabil Med", year:"2026", pmid:"43210105",
+    author:"Iolascon G et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.23736/S1973-9087.26.09835-7",
+    pubtype:["Journal Article"], errata:[],
+    title:"Physikalische Therapien bei Kniearthrose: Leitlinie mit bedingten Empfehlungen",
+    sum:"Systematisches Review und GRADE-Bewertung von instrumentellen Physikalischen Therapien als Ergänzung zu konservativer Rehabilitation bei symptomatischer Kniearthrose.",
+    result:"Bedingte Empfehlung zur Kombination instrumenteller Therapien (Radiofrequenz, PENS, Interferenzströme, PEMF, Lasertherapie, ESWT, Ultraschall, Ganzkörpervibration, Kryotherapie, Kurzwelle) mit konventioneller Rehabilitation. Evidenzsicherheit überwiegend niedrig bis sehr niedrig. Nebenwirkungen durchwegs mild und vorübergehend lokal. Stand-alone-Therapien nicht empfohlen.",
+    transfer:"Italienische Fachgesellschaft SIMFER, Evidenzmethodik und Empfehlungslogik international anwendbar"
   },
   {
-    journal:"Front Immunol", year:"2026", pmid:"43201385",
-    author:"Gu JX et al.", pubdate:"02.12.2026",
-    added:"17.12.2026",
-    title:"PCSK9 als Biomarker für Krankheitsaktivität und Gelenkschäden bei rheumatoider Arthritis",
-    sum:"Klinische Studie mit 537 RA-Patienten und 689 Kontrollen, die Plasma-PCSK9-Spiegel mit Krankheitsaktivität, Laborwerten und Gelenkdeformitäten korrelierte.",
-    result:"PCSK9-Konzentrationen waren bei RA-Patienten erheblich erhöht (178,88 vs. 136,20 ng/mL, p&lt;0,001). PCSK9 korrelierte positiv mit DAS28-ESR (r=0,607, p&lt;0,001), ESR, Rheumafaktor und Fibrinogen. Patienten im höchsten PCSK9-Quartil hatten signifikant mehr Gelenkdeformitäten (37,13% vs. 11,12%, p&lt;0,001). OR für RA: 5,7 (95%-KI 2,96–10,98), für Deformitäten: 4,67 (2,15–10,17). Nach 12-wöchiger DMARD-Therapie sanken PCSK9-Spiegel parallel zu klinischer Besserung.",
-    transfer:"Chinesische Kliniken; valide für Deutschland, da Biomarker universell anwendbar"
+    journal:"Medicine (Baltimore)", year:"2026", pmid:"43210625",
+    author:"Alem G et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.1097/MD.0000000000052053",
+    pubtype:["Journal Article", "Systematic Review"], errata:[],
+    title:"RA-assoziierte Lungenfibrose: JAK-Inhibitoren und Antifibrotika zeigen Signale",
+    sum:"Systematisches Review von 30 Publikationen (23 bestätigte RA-ILD, 4 Overlap-Syndrome, 3 Mimics) zu Präsentation, Diagnostik, Behandlung und Outcomes der RA-assoziierten interstitiellen Lungenerkrankung.",
+    result:"Häufige Muster: übliche interstitielle Pneumonie, nicht-spezifische interstitielle Pneumonie, organisierende Pneumonie, kombinierte Lungenfibrose und Emphysem. Einzelne Patienten zeigten klinische Besserung oder Stabilisierung unter JAK-Inhibitoren und Antifibrotika. Berichte über arzneimittelinduzierte Pneumonitis bei bestehender RA-ILD und akute Exazerbationen nach thoraxchirurgischen Eingriffen. Fallbasierte Evidenz kann Effizienz/Sicherheit nicht etablieren.",
+    transfer:"Systematische Übersicht zu RA-Komplikation, aber nur fallbasiert; keine RCT-Evidenz"
   },
   {
-    journal:"Health Expect", year:"2026", pmid:"43179157",
-    author:"Claret K et al.", pubdate:"Dez. 2026",
-    added:"12.12.2026",
-    title:"Sjögren-Syndrom verstehen: Vier unterschiedliche Lebenserfahrungen von Patienten",
-    sum:"Phänomenografische qualitative Studie mit 24 irischen Patienten mit Sjögren-Syndrom, die verschiedene Deutungs- und Bewältigungsmuster der Erkrankung im Alltag erfasste.",
-    result:"Vier qualitativ unterschiedliche Kategorien der Krankheitserfahrung wurden identifiziert: (1) Sjögren als unsichtbare, unerkannte Last, (2) als Lebensstörer mit Identitätsauswirkung, (3) als ‚Vollzeitaufgabe', (4) als integrierter Alltags-Bestandteil. Die Unterschiede hingen von Wissensstand, Symptomlast, Versorgungserfahrungen und psychosozialer Unterstützung ab. Erkenntnisse deuten auf Bedarf für bessere Früherkennung, spezialisierte multidisziplinäre Versorgungspfade und personenzentrierte Kommunikation.",
-    transfer:"Irisches Gesundheitssystem; europäischer Vergleich zeigt Versorgungslücken, relevant für deutsche Praxis"
+    journal:"BMJ Open", year:"2026", pmid:"43205961",
+    author:"Burgess R et al.", pubdate:"17.12.2026",
+    added:"17.12.2026", doi:"10.1136/bmjopen-2026-124928",
+    pubtype:["Journal Article"], errata:[],
+    title:"Soziale Ungleichheit und Schweregrad bei Patienten in britischen MSK-Diensten",
+    sum:"Querschnittsanalyse von 54.030 Patienten in englischen Community-MSK-Services zur Erfassung sozialer Disparitäten und klinischer Unterschiede bei Servicestart.",
+    result:"20 % der Patienten lebten in den ärmsten Gegenden (Range 2–57 %), 82 % waren Weiße (49–98 %). Im Vergleich zu den wohlhabendsten Vierteln zeigten Patienten in den ärmsten Gegenden 4,88 Punkte schlechtere Werte auf dem MSK-HQ (besser=höher), nach Fallmix-Anpassung noch 2,20 Punkte Unterschied. Zwischen den Services erklärte sich nur 1,3 % der Variation durch organisatorische Faktoren. 64 % der Patienten wurden als schwer beeinträchtigt klassifiziert (MSK-HQ).",
+    transfer:"NHS-England-Daten mit direkter Übertragbarkeit auf deutsches GKV-System strukturelle Disparitäten"
   },
   {
-    journal:"Scand J Immunol", year:"2026", pmid:"43200547",
-    author:"Dorboz R et al.", pubdate:"Dez. 2026",
-    added:"17.12.2026",
-    title:"Anti-CCP-Antikörper vorhersagen frühe Gelenkzerstörung und Osteoporose-Risiko bei RA",
-    sum:"Querschnittsstudie mit 133 neu diagnostizierten, unbehandelten RA-Patienten in Tunesien, die den Einfluss von Anti-CCP-Antikörpern auf Knochenmarkerosion, Larsen- und Sharp/Van der Heijde-Scores, Knochendichte und FRAX-Frakturwahrscheinlichkeit prüfte.",
-    result:"Gelenkeroionen traten signifikant häufiger bei Anti-CCP-positiven Patienten auf (84,2% vs. 36,8%, OR 9,1, 95%-KI 3,9–21,6, p=2,8E-7). Larsen-Score (p=2,2E-20) und Sharp/Van der Heijde-Score (p=6,4E-20) waren signifikant höher. Osteoporose lag bei 42,1% (Anti-CCP+) vs. 13,2% (Anti-CCP−) vor (p=0,001). 10-Jahres-Wahrscheinlichkeiten für große osteoporotische Frakturen und Hüftfrakturen nach FRAX waren signifikant erhöht (p=0,002 bzw. p=0,006).",
-    transfer:"Nordafrika; Biomarker-Stratifizierung ist universell, aber Prävention osteoporose-bezogener Komplikationen erfordert deutsche Versorgungsstrukturen (Osteodensitometrie, Prävention)"
+    journal:"Ther Adv Musculoskelet Dis", year:"2026", pmid:"43208028",
+    author:"Areewong S et al.", pubdate:"12.12.2026",
+    added:"18.12.2026", doi:"10.1177/1759720X261512676",
+    pubtype:["Journal Article"], errata:[],
+    title:"Denosumab plus Teriparatid wirksam bei postmenopausaler Osteoporose",
+    sum:"Netzwerk-Metaanalyse von 44 RCTs mit 21.366 Frauen zu Vergleich von Monotherapie, sequenzieller und Kombinationstherapie bei postmenopausaler Osteoporose.",
+    result:"Denosumab + Teriparatid erzeugte größte Steigerungen der LWS-Knochendichte (MD 15 Prozentpunkte, 95%-KI 5–25pp) und Hüft-Knochendichte (MD 8 pp, 95%-KI 1–15pp). Kein Präparat zeigte Frakturreduktion. Zoledronsäure erhöhte Nebenwirkungsrate (RR 4,21, 95%-KI 1,41–12,55). Romosozumab zeigte beste Kurzzeitergebnisse (≤12 Monate).",
+    transfer:"Internationale RCT-Evidenz, Ergebnisse auf deutsches Versorgungssystem übertragbar"
   },
   {
-    journal:"Spec Care Dentist", year:"2026", pmid:"43202849",
-    author:"Katiraie P et al.", pubdate:"Nov. 2026",
-    added:"17.12.2026",
-    title:"Parodontale Therapie bessert Lungenfunktion und Entzündung bei rheumatoider Arthritis",
-    sum:"Randomisierte kontrollierte Studie mit 56 iranischen RA-Patienten mit Parodontitis, von denen 56 in Interventions- (nichtchirurgische parodontale Therapie) oder Kontrollgruppe randomisiert wurden; 37 schlossen ab und wurden analysiert.",
-    result:"Nach 3 Monaten zeigte die Interventionsgruppe (n=18) signifikante Verbesserungen: FEV1 und FEV1/FVC-Ratio nahmen zu; ESR, CRP und CRP/Albumin-Ratio sanken (alle p=0,001). In der Kontrollgruppe (n=19) keine signifikanten Veränderungen. Intergruppen-Vergleiche zeigten statistisch signifikant größere Verbesserungen bei parodontalen und Entzündungsmarkern in der Interventionsgruppe (alle p&lt;0,001). Keine Nebenwirkungen. Lokale parodontale Entzündungskontrolle (Blutung beim Sondieren &lt;10%) wurde objektiv bestätigt.",
-    transfer:"Iran, aber Parodontitis-RA-Verbindung ist universal; deutsche Praxis könnte parodontale Screening-Routinen in RA-Management integrieren"
+    journal:"J Orthop Surg Res", year:"2026", pmid:"43207039",
+    author:"Peng S et al.", pubdate:"28.09.2026",
+    added:"17.12.2026", doi:"10.1186/s13018-026-07251-y",
+    pubtype:["Journal Article", "Network Meta-Analysis", "Comparative Study", "Systematic Review"], errata:[],
+    title:"Epiduralanästhesie bei Bandscheibenentfernung überlegen gegenüber Lokal- und Vollnarkose",
+    sum:"Netzwerk-Metaanalyse von 17 RCTs mit 1.682 Patienten zum Vergleich von Lokalanästhesie, Epiduralblock und Vollnarkose bei perkutaner endoskopischer Lumbalbehandlung.",
+    result:"Epiduralblock reduzierte frühpostoperative Schmerzen gegenüber Lokalanästhesie signifikant (MD −0,83), verbesserte langfristig ODI (MD −1,02) und erhöhte positive Anästhesie-Erfahrung (OR 0,17). SUCRA-Ranking: Epidural beste Wahrscheinlichkeit für Schmerzreduktion (98,4 %), funktionale Erholung (98,0 %) und kürzere OP-Zeit (95,9 %). Lokalanästhesie höchste Nervenprotektions-Wahrscheinlichkeit (82,0 %) aber höheres Angstrisiko. Evidenzsicherheit moderat für primäre Endpunkte, niedrig bis sehr niedrig für sekundäre.",
+    transfer:"Indirekte Evidenz international, aber psychische Belastung in Deutschland relevant dokumentiert"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2485,7 +2491,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "18.12.2026";
+const NEWS_STAND = "19.12.2026";
 const NEWS = [
   {titel:"Mindestmengen bei Kinderchirurgie: IQWiG schließt drei Projekte ab", datum:"2026-12-17", url:"https://www.monitor-versorgungsforschung.de/news/mindestmengen-bei-kinderchirurgie-iqwig-schliesst-drei-projekte-ab/"},
   {titel:"DMP Rheumatoide Arthritis aktualisiert: Rheuma-Liga fordert Verträge", datum:"2026-12-03", url:"https://www.monitor-versorgungsforschung.de/news/dmp-rheumatoide-arthritis-aktualisiert-rheuma-liga-fordert-vertraege/"},

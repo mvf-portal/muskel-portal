@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43210625",
+  "journal": "Medicine (Baltimore)",
+  "year": "2026",
+  "author": "Alem G et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1097/MD.0000000000052053",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Systematische Übersicht zu RA-Komplikation, aber nur fallbasiert; keine RCT-Evidenz",
+  "title": "RA-assoziierte Lungenfibrose: JAK-Inhibitoren und Antifibrotika zeigen Signale",
+  "sum": "Systematisches Review von 30 Publikationen (23 bestätigte RA-ILD, 4 Overlap-Syndrome, 3 Mimics) zu Präsentation, Diagnostik, Behandlung und Outcomes der RA-assoziierten interstitiellen Lungenerkrankung.",
+  "result": "Häufige Muster: übliche interstitielle Pneumonie, nicht-spezifische interstitielle Pneumonie, organisierende Pneumonie, kombinierte Lungenfibrose und Emphysem. Einzelne Patienten zeigten klinische Besserung oder Stabilisierung unter JAK-Inhibitoren und Antifibrotika. Berichte über arzneimittelinduzierte Pneumonitis bei bestehender RA-ILD und akute Exazerbationen nach thoraxchirurgischen Eingriffen. Fallbasierte Evidenz kann Effizienz/Sicherheit nicht etablieren.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43210105",
+  "journal": "Eur J Phys Rehabil Med",
+  "year": "2026",
+  "author": "Iolascon G et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.23736/S1973-9087.26.09835-7",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italienische Fachgesellschaft SIMFER, Evidenzmethodik und Empfehlungslogik international anwendbar",
+  "title": "Physikalische Therapien bei Kniearthrose: Leitlinie mit bedingten Empfehlungen",
+  "sum": "Systematisches Review und GRADE-Bewertung von instrumentellen Physikalischen Therapien als Ergänzung zu konservativer Rehabilitation bei symptomatischer Kniearthrose.",
+  "result": "Bedingte Empfehlung zur Kombination instrumenteller Therapien (Radiofrequenz, PENS, Interferenzströme, PEMF, Lasertherapie, ESWT, Ultraschall, Ganzkörpervibration, Kryotherapie, Kurzwelle) mit konventioneller Rehabilitation. Evidenzsicherheit überwiegend niedrig bis sehr niedrig. Nebenwirkungen durchwegs mild und vorübergehend lokal. Stand-alone-Therapien nicht empfohlen.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43208028",
+  "journal": "Ther Adv Musculoskelet Dis",
+  "year": "2026",
+  "author": "Areewong S et al.",
+  "pubdate": "12.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1177/1759720X261512676",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale RCT-Evidenz, Ergebnisse auf deutsches Versorgungssystem übertragbar",
+  "title": "Denosumab plus Teriparatid wirksam bei postmenopausaler Osteoporose",
+  "sum": "Netzwerk-Metaanalyse von 44 RCTs mit 21.366 Frauen zu Vergleich von Monotherapie, sequenzieller und Kombinationstherapie bei postmenopausaler Osteoporose.",
+  "result": "Denosumab + Teriparatid erzeugte größte Steigerungen der LWS-Knochendichte (MD 15 Prozentpunkte, 95%-KI 5–25pp) und Hüft-Knochendichte (MD 8 pp, 95%-KI 1–15pp). Kein Präparat zeigte Frakturreduktion. Zoledronsäure erhöhte Nebenwirkungsrate (RR 4,21, 95%-KI 1,41–12,55). Romosozumab zeigte beste Kurzzeitergebnisse (≤12 Monate).",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43207039",
+  "journal": "J Orthop Surg Res",
+  "year": "2026",
+  "author": "Peng S et al.",
+  "pubdate": "28.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s13018-026-07251-y",
+  "pubtype": [
+   "Journal Article",
+   "Network Meta-Analysis",
+   "Comparative Study",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Indirekte Evidenz international, aber psychische Belastung in Deutschland relevant dokumentiert",
+  "title": "Epiduralanästhesie bei Bandscheibenentfernung überlegen gegenüber Lokal- und Vollnarkose",
+  "sum": "Netzwerk-Metaanalyse von 17 RCTs mit 1.682 Patienten zum Vergleich von Lokalanästhesie, Epiduralblock und Vollnarkose bei perkutaner endoskopischer Lumbalbehandlung.",
+  "result": "Epiduralblock reduzierte frühpostoperative Schmerzen gegenüber Lokalanästhesie signifikant (MD −0,83), verbesserte langfristig ODI (MD −1,02) und erhöhte positive Anästhesie-Erfahrung (OR 0,17). SUCRA-Ranking: Epidural beste Wahrscheinlichkeit für Schmerzreduktion (98,4 %), funktionale Erholung (98,0 %) und kürzere OP-Zeit (95,9 %). Lokalanästhesie höchste Nervenprotektions-Wahrscheinlichkeit (82,0 %) aber höheres Angstrisiko. Evidenzsicherheit moderat für primäre Endpunkte, niedrig bis sehr niedrig für sekundäre.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43205961",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Burgess R et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1136/bmjopen-2026-124928",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "NHS-England-Daten mit direkter Übertragbarkeit auf deutsches GKV-System strukturelle Disparitäten",
+  "title": "Soziale Ungleichheit und Schweregrad bei Patienten in britischen MSK-Diensten",
+  "sum": "Querschnittsanalyse von 54.030 Patienten in englischen Community-MSK-Services zur Erfassung sozialer Disparitäten und klinischer Unterschiede bei Servicestart.",
+  "result": "20 % der Patienten lebten in den ärmsten Gegenden (Range 2–57 %), 82 % waren Weiße (49–98 %). Im Vergleich zu den wohlhabendsten Vierteln zeigten Patienten in den ärmsten Gegenden 4,88 Punkte schlechtere Werte auf dem MSK-HQ (besser=höher), nach Fallmix-Anpassung noch 2,20 Punkte Unterschied. Zwischen den Services erklärte sich nur 1,3 % der Variation durch organisatorische Faktoren. 64 % der Patienten wurden als schwer beeinträchtigt klassifiziert (MSK-HQ).",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43204609",
+  "journal": "Pain Pract",
+  "year": "2027",
+  "author": "Heikkala E et al.",
+  "pubdate": "Jan. 2027",
+  "added": "17.12.2026",
+  "doi": "10.1111/papr.70243",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnische bevölkerungsbasierte Kohorte, Methoden auf deutsches Screening übertragbar",
+  "title": "ROPS-Screening identifiziert andere Risikogruppen als etablierte MSK-Vorhersage-Tools",
+  "sum": "Vergleich des neuen Risk-of-Pain-Spreading-Screening mit STarT Back Tool und Örebro-Fragebogen bei 3.301–4.276 Probanden aus Finnlands Geburtskohorte 1966 (Alter 46 Jahre).",
+  "result": "Spearman-Korrelation zwischen ROPS und STarT Back: 0,24 (95%-KI 0,20–0,27); ROPS und ÖMPSQ-SF: 0,28 (0,25–0,31). Prozentuale Übereinstimmung 75 % bzw. 77 %. Cohens Kappa deutete schlechte Übereinstimmung an (0,22 bzw. 0,30), Gwet's AC1 aber gute (0,71–0,73). Konkordanz vor allem durch Identifikation von Niedrig-Risiko-Patienten getrieben.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43202849",
   "journal": "Spec Care Dentist",
   "year": "2026",
