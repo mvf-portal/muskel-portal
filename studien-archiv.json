@@ -1,5 +1,135 @@
 [
  {
+  "pmid": "43213285",
+  "journal": "Int J Rheum Dis",
+  "year": "2026",
+  "author": "Özdemir E et al.",
+  "pubdate": "Dez. 2026",
+  "added": "19.12.2026",
+  "doi": "10.1111/1756-185x.71016",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkische Routinedaten; Mechansmus-Hypothese (Histamin-Mastzellenaktivierung) benötigt RCT-Bestätigung.",
+  "title": "Antihistamine senken Analgetika-Verbrauch bei Hüft-OA um 14,3 % – Frühe Fälle profitieren mehr",
+  "sum": "Retrospektive Kohortenstudie aus drei türkischen Zentren mit 920 Hüft-OA-Patienten (KL 1–4), 272 mit Antihistaminen, 648 ohne, über 12 Monate.",
+  "result": "Analgetika-Reduktion mit Antihistaminen: -15,2 % ± 11,5 % versus -0,9 % ± 5,3 % ohne (Differenz -14,3 %, 95%-KI -15,8 bis -12,9; p<0,001). Effekt größer bei frühen Stadien (KL 1–2: -23,5 % vs. KL 3–4: -4,5 %; p<0,001). Klinische Besserung häufiger mit Antihistaminen (53,3 % vs. 21,8 %; OR 4,03). Ergebnisse robust unter Propensity-Matching und IPTW.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43212773",
+  "journal": "Rheumatology (Oxford)",
+  "year": "2026",
+  "author": "Ikdahl E et al.",
+  "pubdate": "18.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1093/rheumatology/keag702",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nordische Register; Datenlage auf deutsches Rheumatologie-Register EPRD übertragbar.",
+  "title": "Interstitielle Lungenkrankheit bei RA: Fünfjahressterblichkeit 2,5× erhöht",
+  "sum": "Registeranalyse aus fünf nordischen Ländern bei RA-Patienten nach DMARD-Start (b/tsDMARD): 328 RA-Patienten mit ILD versus 2.314 RA-Vergleichspersonen über 5 Jahre.",
+  "result": "Todesrate bei RA-ILD: 27,7 % (91/328) versus 11,9 % bei RA-Comparatoren (276/2.314). Hazard Ratio 2,5 (95%-KI 2,0–3,2). Bei Allgemeinbevölkerung mit ILD: 33,9 % versus 7,8 % ohne ILD (HR 7,8; 95%-KI 5,8–10,7). Krankheitsaktivität modifizierte die RA-ILD-Mortalität nicht.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43212648",
+  "journal": "Adv Rheumatol",
+  "year": "2026",
+  "author": "Cruz VA et al.",
+  "pubdate": "24.08.2026",
+  "added": "18.12.2026",
+  "doi": "10.1186/s42358-026-00572-w",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Brasilianische Register; Versorgungsfrage zur Patient-Reported Outcomes-Nutzung in Deutschland relevant.",
+  "title": "Patient-Scores und Composite Index divergieren: 36 % der SDAI-Remissionen zeigen Patienten-Unbehagen",
+  "sum": "Querschnitts-Subanalyse von 485 RA-Patienten aus 11 brasilianischen Kliniken mit SDAI <11, Vergleich mit RADAI-definierter Treat-to-Target-Erreichung.",
+  "result": "Bei SDAI <11 (Zielbereich): 63,9 % (n=310) RADAI-konkordant, 36,1 % (n=175) diskordant (RADAI ≥2,2). Unabhängig assoziiert mit Diskordanz: Kortikosteroid-Gebrauch (OR 2,62), Gelenkschmerz-Intensität (OR 1,05 pro Punkt), Patienten-Global-Assessment (OR 1,12), HAQ-Behinderung (OR 2,32). SDAI und RADAI erfassen teils unterschiedliche Krankheitsdimensionen.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43211425",
+  "journal": "Semin Arthritis Rheum",
+  "year": "2026",
+  "author": "Ng ML et al.",
+  "pubdate": "12.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1016/j.semarthrit.2026.153133",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale RCT-Evidenz; Nationale Leitlinie Kreuzschmerz betont Zurückhaltung bei früher Bildgebung/OP; hier: Schulung allein weniger wirksam als Bewegung.",
+  "title": "Patienten-Schulung bei Knie-OA: Kurzfrist-Schmerzlinderung, kein nachhaltiger Nutzen gegenüber Bewegung",
+  "sum": "Systematische Übersicht und Metaanalyse von 26 RCTs (n=4.343) zur Wirksamkeit angeleiteter Schulungsprogramme gegen andere konservative Verfahren bei Knie-OA.",
+  "result": "Schulung vs. Standardcare: Kurzfrist-Schmerzreduktion signifikant (g=-0,49; 95%-KI [-0,97, -0,02]), nicht anhaltend bei Mittel- (g=-0,46, p=0,133) und Langfristfolge (g=-0,25, p=0,209). Schulung unterlegen gegenüber Bewegung (kurz: g=0,98, p=0,037; mittel: g=0,44, p=0,003). Kleine Langzeit-Funktionssteigerung vs. Standardcare (g=-0,16, p=0,028).",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43210760",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Anantasinkul P et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1371/journal.pone.0361081",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Thailand, Einzelzentrum; kleine Sample, ungleiche Folgezeiten; Design-spezifische Risikoprofile erfordern weitere Validierung.",
+  "title": "Sprunggelenks-TEP: Beide Systeme ähnliche Langzeitresultate, unterschiedliche Komplikationsmuster",
+  "sum": "Retrospektive Vergleichsstudie von 44 primären Sprunggelenks-Endoprothesen (27 Hintegra mobil, 17 Cadence starr) mit Mindestfolge 2 Jahre (110,1 ± 14,1 Monate Hintegra, 47,9 ± 18,5 Cadence).",
+  "result": "Beide Gruppen signifikante klinische Besserung (p<0,05), keine statistisch signifikanten Unterschiede in Outcomes oder radiographischer Achsenstellung. Komplikationen: Cadence häufiger intraoperativ Frakturen (29,4 % vs. 11,1 %), Hintegra häufiger späte Verschleiß/Lockerung (11,1–14,8 % vs. 5,9 %). Überlebensrate: Hintegra 100 % bei 2/5 Jahren, 96,2 % bei 9 Jahren; Cadence 100 % bei 2 Jahren, 93,3 % bei 5 Jahren (log-rank p=0,124).",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43206826",
+  "journal": "BMC Musculoskelet Disord",
+  "year": "2026",
+  "author": "Bajzová P et al.",
+  "pubdate": "09.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12891-026-10405-y",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Mitteleuropa, vergleichbare Arbeitsbedingungen; übertragbar auf Deutschland.",
+  "title": "Muskuloskelettale Schmerzen bei Gesundheitsfachkräften: 51–84% berichten Kopf-Nacken-Beschwerden",
+  "sum": "Querschnittserhebung in der Slowakei mit 801 Gesundheitsberuflern (Physiotherapeuten, Pflegekräfte, Rettungsassistenten, Ärzte) mittels Nordic Musculoskeletal Questionnaire.",
+  "result": "Höchste Prävalenz im Kopf-Nacken-Bereich: 51,03 % bei Pflegekräften (84,02 % in 12 Monaten). Unterer Rücken und oberer Rücken häufig, ohne Geschlechtsdisparitäten. Bei Physiotherapeuten: Frauen berichten signifikant mehr Kopf-Nacken-Schmerzen (78,24 % vs. 53,13 %, p=0,004). Frauliches Geschlecht signifikanter Prädiktor für Schmerzen. Bedarf für ergonomische Anpassungen und präventive Maßnahmen dokumentiert.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43206001",
+  "journal": "Reumatol Clin (Engl Ed)",
+  "year": "2026",
+  "author": "Rusinovich-Lovgach O et al.",
+  "pubdate": "Dez. 2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/j.reumae.2026.502321",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Spanische Klinikdaten; Lücken zwischen Empfehlungen und Routine auch in Deutschland zu erwarten.",
+  "title": "Rheumtoide Arthritis in Spanien: Mäßige Versorgungsqualität mit Lücken bei Treat-to-Target",
+  "sum": "Retrospektive Auditierung von 373 Patientenakten aus 29 spanischen Rheumakliniken (2016–2017) zur Umsetzung der Treat-to-Target-Strategie.",
+  "result": "Gesamtqualitätsscore 5,36 von 10 Punkten. Frühe Diagnose und DMARD-Start innerhalb eines Monats nur bei 55,0 % bzw. 43,9 % erreicht. Composite Disease Activity Index dokumentiert bei 49,7 %, korrekte Dokumentation bei nur 6,4 %. Bei dokumentierter DAS28/SDAI erreichten 79,7 % niedrige Aktivität und 66,6 % Remission. Sicherheitsscreening mangelhaft: Tuberkulose in 17,7 %, Virushepatitis in 28,3 % dokumentiert.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43210625",
   "journal": "Medicine (Baltimore)",
   "year": "2026",
