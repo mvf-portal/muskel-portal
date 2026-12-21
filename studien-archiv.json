@@ -1,5 +1,133 @@
 [
  {
+  "pmid": "43216521",
+  "journal": "Clin Biomech (Bristol)",
+  "year": "2026",
+  "author": "Rogoschin J et al.",
+  "pubdate": "17.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.clinbiomech.2026.107057",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Kliniken mit Biomechanik-Laboren, transferierbar auf deutschsprachigen Raum, vergleichbare orthopädische Versorgung",
+  "title": "Valgus-Orthese bei medialer Gonarthrose: 26 % Reduktion der Knieadduktionslast bei guter Compliance",
+  "sum": "Prospektive Studie an 20 Patienten mit medialer Kniearthrose, die eine Valgus-Orthese sechs Wochen lang trugen und mit Bewegungsanalyse, klinischen Scores und biomechanischen Messungen untersucht wurden.",
+  "result": "Signifikante Reduktion des Knee-Adduction-Moment um 26,21 % und des Knee-Adduction-Impulse um 15,0 %. Die mediale Kompartiment-Kontaktkraft sank um 8,45 %. Höhere Tragebereitschaft korrelierte mit größeren biomechanischen Effekten. Der KOOS-Symptom-Subscore verbesserte sich signifikant. Die Assoziation zwischen biomechanischen Parametern und klinischen Outcomes war begrenzt und inkonsistent.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43215050",
+  "journal": "Rheumatol Adv Pract",
+  "year": "2026",
+  "author": "Alduhayhi S et al.",
+  "pubdate": "30.11.2026",
+  "added": "19.12.2026",
+  "doi": "10.1093/rap/rkag153",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische und ostasiatische Populationen, genetische Risikofaktoren grundsätzlich universell, aber ethnische Stratifikation empfohlen",
+  "title": "Genetische RA-Anfälligkeit erhöht KHK- und Diabetes-Risiko; LDL-C mediiert T2DM-Assoziation",
+  "sum": "Zweistichproben-Mendelsche Randomisierung an 53.663 RA-Fällen und 1.064.978 Kontrollen (Europa und Ostasien), um kausale Effekte genetischer RA-Anfälligkeit auf kardio-metabolische Erkrankungen zu schätzen; Mediationsanalysen für BMI, Triglyceride, HDL, LDL-C und CRP.",
+  "result": "Genetische RA-Anfälligkeit erhöht KHK-Risiko (OR 1,037; 95%-KI 1,013–1,062; P=0,0027) und Typ-2-Diabetes-Risiko (OR 1,078; 1,049–1,107; P=4,63×10⁻⁸). Seropositive RA assoziiert mit T2DM (OR 1,047; 1,029–1,066; P=3,91×10⁻⁷). LDL-C zeigte Mediatoreffekt auf RA-T2DM-Assoziation.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43212767",
+  "journal": "Rheumatology (Oxford)",
+  "year": "2026",
+  "author": "Lee S et al.",
+  "pubdate": "18.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1093/rheumatology/keag704",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südkorea mit landesweitem Versicherungsregister; Ergebnis für deutsche RA-Patienten relevant, aber Prävalenzunterschiede zwischen Ländern beachten",
+  "title": "Entzündliche Arthritiden erhöhen VTE-Risiko doppelt; RA zeigt höchste Inzidenz",
+  "sum": "Nationale koreanische Kohortenstudie (2010–2021) mit 100.775 Arthritis-Patienten (RA 67.835, AS 29.131, PsA 3.809) und 302.325 Kontrollen, 1:3 propensity-score-matched, mittlere Nachbeobachtung 7,00 Jahre, Cox-Modelle und Fine-Gray-Competing-Risk-Modelle.",
+  "result": "Inflammatory Arthritis assoziiert mit erhöhtem VTE-Risiko (sHR 2,28; 95%-KI 2,20–2,36). RA: sHR 2,34 (2,26–2,43), AS: sHR 2,06 (1,92–2,21), PsA: sHR 2,08 (1,76–2,45). RA zeigte höchste Inzidenz und relatives Risiko; AS und PsA ähnliche relative Risiken, aber niedriger als RA. Assoziation blieb nach Lifestyle-Adjustments konsistent.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43212598",
+  "journal": "Arthritis Res Ther",
+  "year": "2026",
+  "author": "Riegger J et al.",
+  "pubdate": "16.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1186/s13075-026-03968-7",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Grundlagen für künftige Therapieentwicklung, Biomarker-Validierung erforderlich, nicht unmittelbar in deutsche Versorgung übertragbar",
+  "title": "Komplementsystem in Arthrose: Mediatoren für Entzündung und Knorpeldegeneration identifiziert",
+  "sum": "Narratives Review der Rolle des Komplementsystems als Mediator zwischen angeborener Immunantwort und Gewebeschädigung in der Arthrose, basierend auf klinischen, proteomischen und experimentellen Studien.",
+  "result": "Komplementproteine und deren Aktivierungsprodukte sind in Synovialflüssigkeit und Zirkulation von Arthrose-Patienten verändert. Sie wirken je nach Kontext fördernd oder protektiv auf Arthrose-Pathogenese. Komplementgerichtete Interventionen zeigen therapeutisches Potenzial. Prospektive Validierung für Biomarker und therapeutische Ziele bleibt begrenzt.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43210973",
+  "journal": "Eur J Pain",
+  "year": "2027",
+  "author": "Simmons MJ et al.",
+  "pubdate": "Jan. 2027",
+  "added": "18.12.2026",
+  "doi": "10.1002/ejp.70480",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Norwegen, vergleichbares Versicherungssystem, Registerqualität wie deutsches Datenschutzsystem; Schnittstelle zwischen MSK-Versorgung und psychischer Gesundheit",
+  "title": "Langzeitverlauf: Psychische Belastung schon in Jugend mit erhöhtem MSK-Leidensdruck verknüpft",
+  "sum": "13-jährige prospektive Kohortenstudie mit 8196 norwegischen Probanden (Baseline 13–19 Jahre), die Nutzungsmuster für Muskelskelettal- und psychisch-bedingte Behandlungen mittels Registerverkettung analysierte.",
+  "result": "Fünf Trajektorie-Klassen identifiziert. 45,1 % der Frauen und 54,8 % der Männer zeigten durchgehend niedrige Nutzung beider Behandlungskategorien. Bei Frauen 7,6–22,7 % und bei Männern 7,0–15,7 % verteilten sich auf Klassen mit MSK-dominanten, psychisch-dominanten oder gemischten Nutzungsmustern. Niedrigere wahrgenommene Familieneinkommen waren mit höherem Risiko für psychisch-bedingte Behandlungsnutzung assoziiert.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43207066",
+  "journal": "Arthritis Res Ther",
+  "year": "2026",
+  "author": "Wu W et al.",
+  "pubdate": "22.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s13075-026-03902-x",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Multizenterstudie mit deutschen EUSTAR-Zentren; Risikoklassifikation für Praxis anwendbar",
+  "title": "Anti-U1RNP-positive Sklerodermie: jüngerer Erkrankungsbeginn, Entzündung und Nieren-/Herzbefall gehäuft",
+  "sum": "Querschnittanalyse von 8391 SSc-Patienten aus der europäischen EUSTAR-Datenbank, davon 408 (4,9 %) mit Anti-U1RNP-Antikörpern, hinsichtlich demographischer und klinischer Merkmale.",
+  "result": "Anti-U1RNP-Antikörper assoziiert mit jüngerem Erkrankungsbeginn (OR 0,96 pro Jahr; 95%-KI 0,95–0,97), Synovitis (OR 1,82; 1,20–2,77), pulmonaler Hypertonie (OR 2,13; 1,41–3,20), Proteinurie (OR 2,25; 1,29–3,93), niedrigerem mRSS (OR 0,95; 0,93–0,98) und erhöhter ESR (OR 1,48; 1,03–2,12). Negative Assoziation mit White-Ethnie (OR 0,25; 0,17–0,37).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43205990",
+  "journal": "Lupus Sci Med",
+  "year": "2026",
+  "author": "Barakzai R et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1136/lupus-2026-002438",
+  "pubtype": [
+   "Journal Article",
+   "Consensus Statement"
+  ],
+  "errata": [],
+  "transfer": "Europäische Konsensus-Leitlinie mit deutschen Zentren; internationale Harmonisierung für Therapieziele und klinische Trials",
+  "title": "SLE-Remission neu definiert: glucocorticoidfrei, keine Immunsuppressiva, serologische Ruhe gefordert",
+  "sum": "Konsensusbericht der internationalen DORIS-PLUS Task Force basierend auf drei Consensus-Meetings (2025–2026) mit 71 Fachleuten; Ziel war Entwicklung einer Definition für ‚tiefe Remission' in SLE.",
+  "result": "Consensus-Definition DORIS+ etabliert: Zustand jenseits klinischer Remission, erreichbar für Patienten-Subgruppe. Erfordert günstige Patienten-Erfahrung, klinische Stille, Absetzen von Glucocorticoiden für SLE und keine Immun-/Biologika-Therapie (Antimalariae erlaubt). Serologische Stille definiert durch Limitationen bei Anti-dsDNA-Antikörpern und Komplement-Anomalien. Organ-spezifische Remissions-Definitionen für sieben Organsysteme erreicht. Konsensusfindung zu ZNS-Befall und zusätzlichen Markern ausstehend. Finale Definition 2027 erwartet.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43213285",
   "journal": "Int J Rheum Dis",
   "year": "2026",
