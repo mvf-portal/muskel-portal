@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43222334",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Bossung H et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1371/journal.pone.0364688",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Deutschland/Schweiz (Autorenaffiliatonen); limitiert auf metabolisches Mechanismus-Verständnis",
+  "title": "Blutflussrestriktion im Training: metabolische Anpassung ohne Hochbelastung",
+  "sum": "Systematische Übersicht (10 Studien, PRISMA/GRADE) zu Blutflussrestriktionstraining (BFR) und Mitochondrien-/Sauerstoffanpassung in Skelettmuskulatur, gemessen durch NIRS und Muskelbiopsien.",
+  "result": "Niedriges BFR (20–30% 1-RM) erzeugt potenten metabolischen Reiz: reduzierte Muskeloxygenierung, verringerte Wasserstoffperoxid-Emissionsraten. Chronische Interventionen (4–12 Wochen) verbesserten vaskuläre und Sauerstoffabgabe-Ergebnisse sowie funktionelle Kapazität. OXPHOS-Proteinänderungen inkonsistent. BFR erhöht AMPK-PGC-1α-Signalisierung und VEGF. Effekt primär auf Sauerstofftransport, nicht Mitochondrien-Biogenese.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43219973",
+  "journal": "Arthritis Rheumatol",
+  "year": "2026",
+  "author": "Lai R et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1002/art.70418",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, 4 Zentren; Strukturen vergleichbar, aber begrenzte klinische Relevanz des Effekts",
+  "title": "Intraartikuläre Chlorpheniramidmaleat bei Kniearthrose: modest Schmerzverbesserung",
+  "sum": "316 Patienten mit symptomatischer Kniearthrose (Kellgren-Lawrence 1–2) erhielten 8 wöchentliche intraartikuläre Injektionen Chlorpheniramidmaleat+Hyaluronsäure oder Placebo+Hyaluronsäure über 12 Monate.",
+  "result": "WOMAC-Schmerz bei 12 Monaten: Chlorpheniramin-Gruppe -3,6, Placebo -3,0 (Differenz 0,5 Punkte; 95%-KI 0,1–0,9; p=0,02). Tibiales Knorpelvolumen unterschied sich nicht (61,4 vs. 18,0 mm³; p=0,47). Verbesserung unterhalb der klinisch bedeutsamen Differenz. 90,5% Follow-up-Quote.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43219361",
+  "journal": "J Exp Orthop",
+  "year": "2026",
+  "author": "Itoh M et al.",
+  "pubdate": "19.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1002/jeo2.71042",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan, spezialisierte Klinik; Vergleich informiert Shared Decision-Making in Deutschland",
+  "title": "Knieendoprothese vs. Tibiakopfumstellung: Schmerzerleichterung vs. Beweglichkeit",
+  "sum": "802 Kniee mit Kellgren-Lawrence-Grad 3–4 wurden 1:1 für Alter, präoperative Flexion und Aktivitätsniveau gemappt. 61 Paare verglichen Totalendoprothese (TKA) mit Osteotomie (OAK).",
+  "result": "KOOS-Schmerz-Verbesserung größer nach TKA (Differenz 9,0 Punkte; 95%-KI 2,4–15,7). Postoperative Flexion größer nach OAK (−4,7°; 95%-KI −8,5° bis −0,9°). Mediane postoperative KOOS-Schmerz identisch (91,7 beide Gruppen). MCID-Erreichung unterschied sich nicht deutlich. Covariate-Adjustierung attenuierte Unterschiede.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43218453",
+  "journal": "BMC Musculoskelet Disord",
+  "year": "2026",
+  "author": "Hestnes I et al.",
+  "pubdate": "08.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12891-026-10429-4",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Norwegen, öffentliches Versicherungssystem; Versorgungsstruktur vergleichbar",
+  "title": "Zoledronsäure nach Hüftfraktur: kein erhöhtes Risiko für Komplikationen",
+  "sum": "1924 Patienten ≥50 Jahren mit Hüftfrakturen wurden untersucht: 876 erhielten postoperativ Zoledronsäure, 1048 nicht (Kontrollgruppe aus historischer Kohorte).",
+  "result": "Nach Matching und Anpassung zeigten behandelte Patienten: OR für akute Komplikationen 0,5 (95%-KI 0,4–0,6), keine Unterschiede bei medizinischen/orthopädischen 30-Tage- oder 1-Jahres-Komplikationen, niedrigere Rate für neue Frakturen im Jahr 1 (OR 0,5, 95%-KI 0,4–0,7). Behandlungsrate auch bei Patienten ≥90 Jahren 57%. Keine erhöhte Mortalität.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43218421",
+  "journal": "BMC Musculoskelet Disord",
+  "year": "2026",
+  "author": "Sehgol TA et al.",
+  "pubdate": "03.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12891-026-10444-5",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanada, spezialisierte Sportmedizin-Zentren; übertragbar auf vergleichbare Fachzentren",
+  "title": "Bilaterale Tibiakopfumstellungsosteotomie: gute Funktionsergebnisse und hohe Rückkehr zur Erwerbstätigkeit",
+  "sum": "15 Patienten mit beidseitiger Kniegelenksarthrose wurden mit simultaner medialer Öffnungskeil-Osteotomie beider Tibiae und früher Belastung behandelt.",
+  "result": "Mittlerer Öffnungswinkel 12,0 mm, Radiologische Konsolidierung bei 28 Knien nach 6 Monaten, 2 Knien nach 9 Monaten. Drei undisplazierte laterale Scharnierbruchlinien, zwei verzögerte Konsolidierungen, beide ohne Reoperation. Keine tiefen Infektionen oder Thromboembolien. 8 von 9 berufstätigen Patienten kehrten nach durchschnittlich 165,1 Tagen zur Arbeit zurück. Alle Patienten beendeten Gehhilfen bis Woche 12.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43199799",
+  "journal": "Rheumatology (Oxford)",
+  "year": "2026",
+  "author": "Sa W et al.",
+  "pubdate": "02.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1093/rheumatology/keag671",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "UK-NHS, öffentliches System; Versorgungsstrukturen nicht direkt übertragbar",
+  "title": "Geschlechterspezifische Unterschiede in juveniler idiopathischer Arthritis: Subtypen, aber keine Behandlungsunterschiede",
+  "sum": "UK-weite Inception-Kohorte (CAPS) mit 1142 Kindern mit neuer Arthritis-Episode zur Analyse geschlechtsspezifischer Unterschiede in Erkrankungstypen, Behandlungstiming und 6- und 12-Monats-Outcomes.",
+  "result": "Geschlecht prägte Subtyp-Verteilung stark (Frauen 64,4% in allen außer Enthesitis-Arthritis, die zu 70% männlich). Baseline-Erkrankungsaktivität, Uveitis, ESR, CRP zeigten keine Geschlechtsspezifität insgesamt. Methotrexat-Einleitung vergleichbar (HR 0,86; 95%-KI 0,73–1,04; p=0,125). 12-Monats-Outcomes weitgehend geschlechtsneutral nach Adjustierung.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
   "pmid": "43216521",
   "journal": "Clin Biomech (Bristol)",
   "year": "2026",

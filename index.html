@@ -2405,78 +2405,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "22. Dez. 2026, 05:26 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Eur J Pain", year:"2027", pmid:"43210973",
-    author:"Simmons MJ et al.", pubdate:"Jan. 2027",
-    added:"18.12.2026", doi:"10.1002/ejp.70480",
+    journal:"Arthritis Rheumatol", year:"2026", pmid:"43219973",
+    author:"Lai R et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.1002/art.70418",
     pubtype:["Journal Article"], errata:[],
-    title:"Langzeitverlauf: Psychische Belastung schon in Jugend mit erhöhtem MSK-Leidensdruck verknüpft",
-    sum:"13-jährige prospektive Kohortenstudie mit 8196 norwegischen Probanden (Baseline 13–19 Jahre), die Nutzungsmuster für Muskelskelettal- und psychisch-bedingte Behandlungen mittels Registerverkettung analysierte.",
-    result:"Fünf Trajektorie-Klassen identifiziert. 45,1 % der Frauen und 54,8 % der Männer zeigten durchgehend niedrige Nutzung beider Behandlungskategorien. Bei Frauen 7,6–22,7 % und bei Männern 7,0–15,7 % verteilten sich auf Klassen mit MSK-dominanten, psychisch-dominanten oder gemischten Nutzungsmustern. Niedrigere wahrgenommene Familieneinkommen waren mit höherem Risiko für psychisch-bedingte Behandlungsnutzung assoziiert.",
-    transfer:"Norwegen, vergleichbares Versicherungssystem, Registerqualität wie deutsches Datenschutzsystem; Schnittstelle zwischen MSK-Versorgung und psychischer Gesundheit"
+    title:"Intraartikuläre Chlorpheniramidmaleat bei Kniearthrose: modest Schmerzverbesserung",
+    sum:"316 Patienten mit symptomatischer Kniearthrose (Kellgren-Lawrence 1–2) erhielten 8 wöchentliche intraartikuläre Injektionen Chlorpheniramidmaleat+Hyaluronsäure oder Placebo+Hyaluronsäure über 12 Monate.",
+    result:"WOMAC-Schmerz bei 12 Monaten: Chlorpheniramin-Gruppe -3,6, Placebo -3,0 (Differenz 0,5 Punkte; 95%-KI 0,1–0,9; p=0,02). Tibiales Knorpelvolumen unterschied sich nicht (61,4 vs. 18,0 mm³; p=0,47). Verbesserung unterhalb der klinisch bedeutsamen Differenz. 90,5% Follow-up-Quote.",
+    transfer:"China, 4 Zentren; Strukturen vergleichbar, aber begrenzte klinische Relevanz des Effekts"
   },
   {
-    journal:"Rheumatology (Oxford)", year:"2026", pmid:"43212767",
-    author:"Lee S et al.", pubdate:"18.12.2026",
-    added:"19.12.2026", doi:"10.1093/rheumatology/keag704",
+    journal:"PLoS One", year:"2026", pmid:"43222334",
+    author:"Bossung H et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.1371/journal.pone.0364688",
+    pubtype:["Journal Article", "Systematic Review"], errata:[],
+    title:"Blutflussrestriktion im Training: metabolische Anpassung ohne Hochbelastung",
+    sum:"Systematische Übersicht (10 Studien, PRISMA/GRADE) zu Blutflussrestriktionstraining (BFR) und Mitochondrien-/Sauerstoffanpassung in Skelettmuskulatur, gemessen durch NIRS und Muskelbiopsien.",
+    result:"Niedriges BFR (20–30% 1-RM) erzeugt potenten metabolischen Reiz: reduzierte Muskeloxygenierung, verringerte Wasserstoffperoxid-Emissionsraten. Chronische Interventionen (4–12 Wochen) verbesserten vaskuläre und Sauerstoffabgabe-Ergebnisse sowie funktionelle Kapazität. OXPHOS-Proteinänderungen inkonsistent. BFR erhöht AMPK-PGC-1α-Signalisierung und VEGF. Effekt primär auf Sauerstofftransport, nicht Mitochondrien-Biogenese.",
+    transfer:"Deutschland/Schweiz (Autorenaffiliatonen); limitiert auf metabolisches Mechanismus-Verständnis"
+  },
+  {
+    journal:"J Exp Orthop", year:"2026", pmid:"43219361",
+    author:"Itoh M et al.", pubdate:"19.12.2026",
+    added:"21.12.2026", doi:"10.1002/jeo2.71042",
     pubtype:["Journal Article"], errata:[],
-    title:"Entzündliche Arthritiden erhöhen VTE-Risiko doppelt; RA zeigt höchste Inzidenz",
-    sum:"Nationale koreanische Kohortenstudie (2010–2021) mit 100.775 Arthritis-Patienten (RA 67.835, AS 29.131, PsA 3.809) und 302.325 Kontrollen, 1:3 propensity-score-matched, mittlere Nachbeobachtung 7,00 Jahre, Cox-Modelle und Fine-Gray-Competing-Risk-Modelle.",
-    result:"Inflammatory Arthritis assoziiert mit erhöhtem VTE-Risiko (sHR 2,28; 95%-KI 2,20–2,36). RA: sHR 2,34 (2,26–2,43), AS: sHR 2,06 (1,92–2,21), PsA: sHR 2,08 (1,76–2,45). RA zeigte höchste Inzidenz und relatives Risiko; AS und PsA ähnliche relative Risiken, aber niedriger als RA. Assoziation blieb nach Lifestyle-Adjustments konsistent.",
-    transfer:"Südkorea mit landesweitem Versicherungsregister; Ergebnis für deutsche RA-Patienten relevant, aber Prävalenzunterschiede zwischen Ländern beachten"
+    title:"Knieendoprothese vs. Tibiakopfumstellung: Schmerzerleichterung vs. Beweglichkeit",
+    sum:"802 Kniee mit Kellgren-Lawrence-Grad 3–4 wurden 1:1 für Alter, präoperative Flexion und Aktivitätsniveau gemappt. 61 Paare verglichen Totalendoprothese (TKA) mit Osteotomie (OAK).",
+    result:"KOOS-Schmerz-Verbesserung größer nach TKA (Differenz 9,0 Punkte; 95%-KI 2,4–15,7). Postoperative Flexion größer nach OAK (−4,7°; 95%-KI −8,5° bis −0,9°). Mediane postoperative KOOS-Schmerz identisch (91,7 beide Gruppen). MCID-Erreichung unterschied sich nicht deutlich. Covariate-Adjustierung attenuierte Unterschiede.",
+    transfer:"Japan, spezialisierte Klinik; Vergleich informiert Shared Decision-Making in Deutschland"
   },
   {
-    journal:"Clin Biomech (Bristol)", year:"2026", pmid:"43216521",
-    author:"Rogoschin J et al.", pubdate:"17.12.2026",
-    added:"19.12.2026", doi:"10.1016/j.clinbiomech.2026.107057",
+    journal:"Rheumatology (Oxford)", year:"2026", pmid:"43199799",
+    author:"Sa W et al.", pubdate:"02.12.2026",
+    added:"16.12.2026", doi:"10.1093/rheumatology/keag671",
+    pubtype:["Journal Article", "Multicenter Study"], errata:[],
+    title:"Geschlechterspezifische Unterschiede in juveniler idiopathischer Arthritis: Subtypen, aber keine Behandlungsunterschiede",
+    sum:"UK-weite Inception-Kohorte (CAPS) mit 1142 Kindern mit neuer Arthritis-Episode zur Analyse geschlechtsspezifischer Unterschiede in Erkrankungstypen, Behandlungstiming und 6- und 12-Monats-Outcomes.",
+    result:"Geschlecht prägte Subtyp-Verteilung stark (Frauen 64,4% in allen außer Enthesitis-Arthritis, die zu 70% männlich). Baseline-Erkrankungsaktivität, Uveitis, ESR, CRP zeigten keine Geschlechtsspezifität insgesamt. Methotrexat-Einleitung vergleichbar (HR 0,86; 95%-KI 0,73–1,04; p=0,125). 12-Monats-Outcomes weitgehend geschlechtsneutral nach Adjustierung.",
+    transfer:"UK-NHS, öffentliches System; Versorgungsstrukturen nicht direkt übertragbar"
+  },
+  {
+    journal:"BMC Musculoskelet Disord", year:"2026", pmid:"43218453",
+    author:"Hestnes I et al.", pubdate:"08.09.2026",
+    added:"20.12.2026", doi:"10.1186/s12891-026-10429-4",
+    pubtype:["Journal Article", "Observational Study"], errata:[],
+    title:"Zoledronsäure nach Hüftfraktur: kein erhöhtes Risiko für Komplikationen",
+    sum:"1924 Patienten ≥50 Jahren mit Hüftfrakturen wurden untersucht: 876 erhielten postoperativ Zoledronsäure, 1048 nicht (Kontrollgruppe aus historischer Kohorte).",
+    result:"Nach Matching und Anpassung zeigten behandelte Patienten: OR für akute Komplikationen 0,5 (95%-KI 0,4–0,6), keine Unterschiede bei medizinischen/orthopädischen 30-Tage- oder 1-Jahres-Komplikationen, niedrigere Rate für neue Frakturen im Jahr 1 (OR 0,5, 95%-KI 0,4–0,7). Behandlungsrate auch bei Patienten ≥90 Jahren 57%. Keine erhöhte Mortalität.",
+    transfer:"Norwegen, öffentliches Versicherungssystem; Versorgungsstruktur vergleichbar"
+  },
+  {
+    journal:"BMC Musculoskelet Disord", year:"2026", pmid:"43218421",
+    author:"Sehgol TA et al.", pubdate:"03.09.2026",
+    added:"20.12.2026", doi:"10.1186/s12891-026-10444-5",
     pubtype:["Journal Article"], errata:[],
-    title:"Valgus-Orthese bei medialer Gonarthrose: 26 % Reduktion der Knieadduktionslast bei guter Compliance",
-    sum:"Prospektive Studie an 20 Patienten mit medialer Kniearthrose, die eine Valgus-Orthese sechs Wochen lang trugen und mit Bewegungsanalyse, klinischen Scores und biomechanischen Messungen untersucht wurden.",
-    result:"Signifikante Reduktion des Knee-Adduction-Moment um 26,21 % und des Knee-Adduction-Impulse um 15,0 %. Die mediale Kompartiment-Kontaktkraft sank um 8,45 %. Höhere Tragebereitschaft korrelierte mit größeren biomechanischen Effekten. Der KOOS-Symptom-Subscore verbesserte sich signifikant. Die Assoziation zwischen biomechanischen Parametern und klinischen Outcomes war begrenzt und inkonsistent.",
-    transfer:"Deutsche Kliniken mit Biomechanik-Laboren, transferierbar auf deutschsprachigen Raum, vergleichbare orthopädische Versorgung"
-  },
-  {
-    journal:"Lupus Sci Med", year:"2026", pmid:"43205990",
-    author:"Barakzai R et al.", pubdate:"17.12.2026",
-    added:"17.12.2026", doi:"10.1136/lupus-2026-002438",
-    pubtype:["Journal Article", "Consensus Statement"], errata:[],
-    title:"SLE-Remission neu definiert: glucocorticoidfrei, keine Immunsuppressiva, serologische Ruhe gefordert",
-    sum:"Konsensusbericht der internationalen DORIS-PLUS Task Force basierend auf drei Consensus-Meetings (2025–2026) mit 71 Fachleuten; Ziel war Entwicklung einer Definition für ‚tiefe Remission' in SLE.",
-    result:"Consensus-Definition DORIS+ etabliert: Zustand jenseits klinischer Remission, erreichbar für Patienten-Subgruppe. Erfordert günstige Patienten-Erfahrung, klinische Stille, Absetzen von Glucocorticoiden für SLE und keine Immun-/Biologika-Therapie (Antimalariae erlaubt). Serologische Stille definiert durch Limitationen bei Anti-dsDNA-Antikörpern und Komplement-Anomalien. Organ-spezifische Remissions-Definitionen für sieben Organsysteme erreicht. Konsensusfindung zu ZNS-Befall und zusätzlichen Markern ausstehend. Finale Definition 2027 erwartet.",
-    transfer:"Europäische Konsensus-Leitlinie mit deutschen Zentren; internationale Harmonisierung für Therapieziele und klinische Trials"
-  },
-  {
-    journal:"Arthritis Res Ther", year:"2026", pmid:"43212598",
-    author:"Riegger J et al.", pubdate:"16.12.2026",
-    added:"18.12.2026", doi:"10.1186/s13075-026-03968-7",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Komplementsystem in Arthrose: Mediatoren für Entzündung und Knorpeldegeneration identifiziert",
-    sum:"Narratives Review der Rolle des Komplementsystems als Mediator zwischen angeborener Immunantwort und Gewebeschädigung in der Arthrose, basierend auf klinischen, proteomischen und experimentellen Studien.",
-    result:"Komplementproteine und deren Aktivierungsprodukte sind in Synovialflüssigkeit und Zirkulation von Arthrose-Patienten verändert. Sie wirken je nach Kontext fördernd oder protektiv auf Arthrose-Pathogenese. Komplementgerichtete Interventionen zeigen therapeutisches Potenzial. Prospektive Validierung für Biomarker und therapeutische Ziele bleibt begrenzt.",
-    transfer:"Grundlagen für künftige Therapieentwicklung, Biomarker-Validierung erforderlich, nicht unmittelbar in deutsche Versorgung übertragbar"
-  },
-  {
-    journal:"Rheumatol Adv Pract", year:"2026", pmid:"43215050",
-    author:"Alduhayhi S et al.", pubdate:"30.11.2026",
-    added:"19.12.2026", doi:"10.1093/rap/rkag153",
-    pubtype:["Journal Article"], errata:[],
-    title:"Genetische RA-Anfälligkeit erhöht KHK- und Diabetes-Risiko; LDL-C mediiert T2DM-Assoziation",
-    sum:"Zweistichproben-Mendelsche Randomisierung an 53.663 RA-Fällen und 1.064.978 Kontrollen (Europa und Ostasien), um kausale Effekte genetischer RA-Anfälligkeit auf kardio-metabolische Erkrankungen zu schätzen; Mediationsanalysen für BMI, Triglyceride, HDL, LDL-C und CRP.",
-    result:"Genetische RA-Anfälligkeit erhöht KHK-Risiko (OR 1,037; 95%-KI 1,013–1,062; P=0,0027) und Typ-2-Diabetes-Risiko (OR 1,078; 1,049–1,107; P=4,63×10⁻⁸). Seropositive RA assoziiert mit T2DM (OR 1,047; 1,029–1,066; P=3,91×10⁻⁷). LDL-C zeigte Mediatoreffekt auf RA-T2DM-Assoziation.",
-    transfer:"Europäische und ostasiatische Populationen, genetische Risikofaktoren grundsätzlich universell, aber ethnische Stratifikation empfohlen"
-  },
-  {
-    journal:"Arthritis Res Ther", year:"2026", pmid:"43207066",
-    author:"Wu W et al.", pubdate:"22.09.2026",
-    added:"17.12.2026", doi:"10.1186/s13075-026-03902-x",
-    pubtype:["Journal Article"], errata:[],
-    title:"Anti-U1RNP-positive Sklerodermie: jüngerer Erkrankungsbeginn, Entzündung und Nieren-/Herzbefall gehäuft",
-    sum:"Querschnittanalyse von 8391 SSc-Patienten aus der europäischen EUSTAR-Datenbank, davon 408 (4,9 %) mit Anti-U1RNP-Antikörpern, hinsichtlich demographischer und klinischer Merkmale.",
-    result:"Anti-U1RNP-Antikörper assoziiert mit jüngerem Erkrankungsbeginn (OR 0,96 pro Jahr; 95%-KI 0,95–0,97), Synovitis (OR 1,82; 1,20–2,77), pulmonaler Hypertonie (OR 2,13; 1,41–3,20), Proteinurie (OR 2,25; 1,29–3,93), niedrigerem mRSS (OR 0,95; 0,93–0,98) und erhöhter ESR (OR 1,48; 1,03–2,12). Negative Assoziation mit White-Ethnie (OR 0,25; 0,17–0,37).",
-    transfer:"Europäische Multizenterstudie mit deutschen EUSTAR-Zentren; Risikoklassifikation für Praxis anwendbar"
+    title:"Bilaterale Tibiakopfumstellungsosteotomie: gute Funktionsergebnisse und hohe Rückkehr zur Erwerbstätigkeit",
+    sum:"15 Patienten mit beidseitiger Kniegelenksarthrose wurden mit simultaner medialer Öffnungskeil-Osteotomie beider Tibiae und früher Belastung behandelt.",
+    result:"Mittlerer Öffnungswinkel 12,0 mm, Radiologische Konsolidierung bei 28 Knien nach 6 Monaten, 2 Knien nach 9 Monaten. Drei undisplazierte laterale Scharnierbruchlinien, zwei verzögerte Konsolidierungen, beide ohne Reoperation. Keine tiefen Infektionen oder Thromboembolien. 8 von 9 berufstätigen Patienten kehrten nach durchschnittlich 165,1 Tagen zur Arbeit zurück. Alle Patienten beendeten Gehhilfen bis Woche 12.",
+    transfer:"Kanada, spezialisierte Sportmedizin-Zentren; übertragbar auf vergleichbare Fachzentren"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2487,11 +2477,11 @@ const RADAR_STAND = "21.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#muskel";
 const RADAR_EIGENES = 15;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-11", "2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05", "2027-02-26", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "21.12.2026";
+const ZUL_STAND = "22.12.2026";
 const ZUL_EIGENE = 15;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 3;
@@ -2501,7 +2491,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "21.12.2026";
+const NEWS_STAND = "22.12.2026";
 const NEWS = [
   {titel:"Mindestmengen bei Kinderchirurgie: IQWiG schließt drei Projekte ab", datum:"2026-12-17", url:"https://www.monitor-versorgungsforschung.de/news/mindestmengen-bei-kinderchirurgie-iqwig-schliesst-drei-projekte-ab/"},
   {titel:"DMP Rheumatoide Arthritis aktualisiert: Rheuma-Liga fordert Verträge", datum:"2026-12-03", url:"https://www.monitor-versorgungsforschung.de/news/dmp-rheumatoide-arthritis-aktualisiert-rheuma-liga-fordert-vertraege/"},
@@ -2511,7 +2501,7 @@ const NEWS = [
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
-  {titel:"Aktiv bleiben, Stürzen vorbeugen / Neue Bewegungsposter der Deutschen Rheuma-Liga", datum:"2026-12-10", url:"https://www.presseportal.de/pm/20920/6407493", quelle:"presseportal.de"},
+  {titel:"Selten aber nicht allein / Deutsche Rheuma-Liga lädt zur Online-Aktionswoche zum Tag der Seltenen 2027 ein", datum:"2026-12-21", url:"https://www.presseportal.de/pm/20920/6414385", quelle:"presseportal.de"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
