@@ -1,5 +1,97 @@
 [
  {
+  "pmid": "43227201",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "De la Ruelle LP et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1371/journal.pone.0364780",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederländische Praxen, vergleichbares europäisches Versorgungssystem",
+  "title": "Patienten wählen Manipulativtherapie aus Vertrauen in Therapeut und erwarteter Passung",
+  "sum": "Qualitative Interviewstudie mit 14 Erwachsenen in den Niederlanden zu den Gründen, warum Patienten mit Kreuzschmerz manuelle Therapie wählen.",
+  "result": "Vier Themenbereiche bestimmten die Wahl: Hoffnung auf Lösungen, Vertrauen in Kompetenz und Beziehung des Therapeuten, wahrgenommene Passung zur körperlichen Situation und Überzeugung, dass der Nutzen Kosten und Risiken rechtfertigt. Die Präferenzen wirkten nicht isoliert, sondern interaktiv.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43226384",
+  "journal": "Pain Physician",
+  "year": "2026",
+  "author": "Le H et al.",
+  "pubdate": "Dez. 2026",
+  "added": "22.12.2026",
+  "doi": "",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "Metaanalyse meist europäischer Zentren, minimale Intervention unter Bildgebung",
+  "title": "Ozon-Chemonukleolyse lindert Bandscheibenschmerz langfristig ähnlich wie Bildgebung zeigt",
+  "sum": "Systematische Übersichtsarbeit und Metaanalyse von 10 Studien (4 RCTs, 6 nicht-randomisiert) zu Ozon-Chemonukleolyse bei Bandscheibenvorfall mit Radikulopathie.",
+  "result": "Größte Schmerzlinderung bei 6–12 Monaten (MD −4,74, 95%-KI −6,04 bis −3,45) und ≥12 Monaten (MD −4,61, −5,95 bis −3,28). Funktionsverbesserung am stärksten bei 6–12 Monaten (SMD −4,46, −7,79 bis −1,12). Höhere Ozonkonzentrationen und männliches Geschlecht zeigten größere Verbesserungen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43224458",
+  "journal": "Arthritis Res Ther",
+  "year": "2026",
+  "author": "Leding C et al.",
+  "pubdate": "01.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s13075-026-03913-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Dänisches Register, direkt übertragbar auf deutsche RA-Versorgung",
+  "title": "TNF- und IL-6-Inhibitoren erhöhen Blutinfektionsrisiko bei RA deutlich",
+  "sum": "Dänische Registeranalyse von 4.128 Fällen mit Blutinfektionen und 20.582 Kontrollen, um das Infektionsrisiko unter verschiedenen Biologika zu untersuchen.",
+  "result": "TNF-Inhibitoren (aIRR 1,23) und IL-6-Rezeptor-Inhibitoren (aIRR 1,38) waren mit erhöhtem Blutinfektionsrisiko assoziiert, während Abatacept und JAK-Inhibitoren keine signifikante Erhöhung zeigten. Golimumab (aIRR 2,40) und Infliximab (aIRR 1,47) trieben das TNFi-Signal. Konkomitante Glukokortikoide verschärften das Risiko.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43219648",
+  "journal": "Res Pract Thromb Haemost",
+  "year": "2026",
+  "author": "Wiese J et al.",
+  "pubdate": "16.11.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.rpth.2026.107072",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche klinische Daten zu Hämophilie-Versorgung",
+  "title": "Blutgerinnungsstörung fördert Muskelschwäche durch Gelenkschäden",
+  "sum": "Fallkontrollstudie mit 34 Hämophilie-Patienten und 34 Kontrollen in Deutschland zur Vorhersage von Muskelkraftverlust durch Gelenkstatus und Muskelstruktur.",
+  "result": "Hämophilie-Patienten zeigten reduzierte Quadrizeps-Dicke und -kraft. Muskelsteifheit war ohne Schädigung normal, bei sonographischen Gelenkschäden aber erhöht. Grouped-Muskeldicke, Gelenkschädigung und Alter erklärten 60,2 % der Varianz der Kraft (multivariates Modell).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43200430",
+  "journal": "J Bodyw Mov Ther",
+  "year": "2026",
+  "author": "Pinho D et al.",
+  "pubdate": "25.06.2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/j.jbmt.2026.06.018",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südeuropäische Daten zu Berufserkrankungen des Bewegungsapparats",
+  "title": "Spielbedingte Muskelo-Skelett-Erkrankungen treffen 59 % portugiesischer Orchestermusiker",
+  "sum": "Querschnittsstudie mit 271 professionellen Orchestermusikern in Portugal zur Prävalenz und Risikogruppen für spielbedingte Erkrankungen und Schmerzen.",
+  "result": "12-Monats-Prävalenz spielbedingter Muskelo-Skelett-Erkrankungen 59,0 %, 4-Wochen-Prävalenz 35,4 %. Höchste Belastung: Nacken (58,3 %), Schultern (47,9 %), Handgelenke/Hände (46,9 %), unterer Rücken (33,3 %). Höhere Odds bei jüngeren Musikern (≤29 Jahre, OR 2,69), Schlagzeugern (OR 8,92) und Teilzeitbeschäftigung (OR 2,22). Mittlere Schmerzintensität 13,2 ± 7,7, Beeinträchtigung 16,6 ± 11,3.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43222334",
   "journal": "PLoS One",
   "year": "2026",
