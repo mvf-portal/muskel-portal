@@ -38,6 +38,24 @@
   "aufgenommen": "2026-12-23"
  },
  {
+  "pmid": "43225476",
+  "journal": "J Med Biochem",
+  "year": "2026",
+  "author": "Wu Z et al.",
+  "pubdate": "09.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.5937/jomb0-65016",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Entzündungsmarker-Stratifikation übertragbar auf deutsche Versorgungsrealität",
+  "title": "Entzündungsmarker prognostizieren Kniearthrose-Progression",
+  "sum": "Prospektive Kohortenstudie mit 320 Patienten über 36 Monate zur Vorhersage von radiographischer Progression und Wechseloperation durch Serum-IL-15, TNF-α und YKL-40.",
+  "result": "Erhöhte Baseline-Level aller drei Marker waren unabhängige Prädiktoren für radiographische Progression (IL-15: OR 2,41; TNF-α: OR 2,08; YKL-40: OR 2,85). Ein kombiniertes High-Risk-Inflammatory-Phenotype (≥2 Marker) zeigte überlegene Vorhersagekraft (OR 5,12 für Progression; HR 3,45 für Wechseloperation); AUC verbesserte sich von 0,68 auf 0,79.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43224458",
   "journal": "Arthritis Res Ther",
   "year": "2026",
