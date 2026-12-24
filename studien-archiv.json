@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43229135",
+  "journal": "BMC Musculoskelet Disord",
+  "year": "2026",
+  "author": "Wang T et al.",
+  "pubdate": "08.09.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12891-026-10461-4",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Chinesische Registerdaten, aber Erkenntnis zu Alterseignung bei Doppelseiten-UKA für deutsche Mindestmengen-Diskussion relevant.",
+  "title": "Alter kein Risikofaktor für Komplikationen nach beidseitiger Knie-Teilendoprothese",
+  "sum": "Retrospektive Kohortenstudie mit 245 Patienten (490 Knie) in zwei Zentren (Qingdao, Hebei), die zwischen 2010–2020 simultane beidseitige Unikondylär-Endoprothesen erhielten, stratifiziert nach Altersgruppen (<60, 60–69, ≥70 Jahre).",
+  "result": "Mittleres Alter 60,6±7,4 Jahre. Patienten ≥70 Jahre hatten längere Liegedauer (10,9±4,7 vs. 8,4–8,6 Tage; p<0,001) und höhere Kosten (11.029 vs. 9.536–9.832 USD; p=0,039). Komplikationsrate ohne Unterschied zwischen Gruppen (χ²=4,12, p=0,127). Implantat-Überlebensraten vergleichbar: 95,1 % (<60), 95,5 % (60–69), 95,3 % (≥70 Jahre); χ²=0,039, p=0,98.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43228408",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Campione A et al.",
+  "pubdate": "21.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1136/bmjopen-2026-125712",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Versicherungsdaten mit vollständiger Dokumentation, direkt übertragbar auf Versorgungspraxis.",
+  "title": "Versorgungsmuster bei Kreuzschmerz: Geschlechtsspezifische Unterschiede in Inanspruchnahme und Arbeitsunfähigkeit",
+  "sum": "Retrospektive Kohortenstudie mit 163.404 Versicherten der AOK Baden-Württemberg (2015–2023) zur Analyse von Inanspruchnahme, Komorbiditäten und Arbeitsunfähigkeit nach erstmaligem Kreuzschmerz.",
+  "result": "Innerhalb eines Jahres erhielten 56,1 % eine Schmerzmedikation, 9,2 % Krankengymnastik und 5,5 % Bildgebung; 28,3 % keine Behandlung. Frauen zeigten zwei Cluster (Komorbidität+Behandlung: 39,1 %; niedriger: 60,9 %), Männer drei (mit unterschiedlicher Arbeitsunfähigkeit). 39,1 % der erwerbstätigen Patienten hatten mindestens eine Krankschreibung. Komorbidität und Arbeitsunfähigkeit waren Hauptdiskriminatoren.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43228175",
+  "journal": "Bone",
+  "year": "2026",
+  "author": "Grøvle L et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1016/j.bone.2026.118220",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Beteiligung (Deutschland, Norwegen, Schweiz), internationale klinische Relevanz für Diagnostik.",
+  "title": "Einheitliche Diagnosekriterien für Knochenmarködem-Syndrome: Internationaler Expertenkonsens",
+  "sum": "Delphi-Konsensusverfahren mit 48 internationalen Experten zur Vereinigung von Knochenmarködem-Syndrom, transienter Hüftosteoporose und regionaler migrierender Osteoporose unter einheitlicher Nomenklatur und Diagnostik.",
+  "result": "Vollständiger Konsens (77,1 % volle Zustimmung) zur Zusammenfassung unter dem Begriff „Bone Marrow Edema Syndrome",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43228135",
+  "journal": "J Vasc Interv Radiol",
+  "year": "2026",
+  "author": "Belabbas HN et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1016/j.jvir.2026.109252",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Kliniken mit Intervention können Verfahren evaluieren, aber: sehr klein, 58 % Datenverlust im Follow-up.",
+  "title": "Perkutane arteriöse Embolisierung lindert Hüftarthrose-Schmerz bei Nichteignung für Endoprothese",
+  "sum": "Retrospektive Kohorte mit 50 Patienten mit symptomatischer Hüftarthrose, nicht geeignet oder unwillig zur Hüft-TEP, die eine transarterielle periziekuläre Embolisierung mit Mikrosphären ± Imipenem/Cilastatin erhielten.",
+  "result": "Technischer Erfolg in 92 % (46/50). Bei 29 Patienten mit Follow-up: VAS-Schmerz sank von 7,4 auf 4,1 (Reduktion 3,3; 95%-KI 1,9–4,7); WOMAC von 73,5 auf 42,2. 48,1 % zeigten ≥50 % WOMAC-Besserung, 46,4 % waren zufrieden, 37,9 % unterzogen sich später einer TEP. Nur 3 Nebenwirkungen (SIR Grad 1–2) in 50 Verfahren.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43200491",
+  "journal": "J Bodyw Mov Ther",
+  "year": "2026",
+  "author": "de Vasconcelos CM et al.",
+  "pubdate": "30.07.2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/j.jbmt.2026.07.056",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kleine Stichprobe, explorativ, aber relevant für Rehabilitation – Steifheit kein Indikator für Schmerzempfindlichkeit.",
+  "title": "Narbenelastizität nach Knie- und Hüft-OP: Kein Zusammenhang mit Druckschmerz",
+  "sum": "Explorative Querschnittsstudie mit 21 Patienten (6 Knie, 15 Hüfte ≥1 Jahr postoperativ) zur Assoziation zwischen Narbeneigenschaften (Adhäsion, Steifheit mittels Indentometrie) und Druckschmerzschwelle (Algometrie).",
+  "result": "Mittlere POSAS-Werte: 17,5±3,9 (Beobachter), 15,9±9,5 (Patient); Adhäsion 0,51±0,20, Steifheit 2,60±1,42 N/mm, Druckschmerzschwelle 21,54±13,36 N. Keine signifikanten Korrelationen zwischen Adhäsion, Steifheit und Druckschmerz. Moderate negative Korrelation: höhere Steifheit mit besserer Narbe (r=−0,590, p=0,004).",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43200272",
+  "journal": "J Bodyw Mov Ther",
+  "year": "2026",
+  "author": "Cervaens M et al.",
+  "pubdate": "06.08.2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/j.jbmt.2026.08.008",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Portugal, aber berufliche Ergonomie-Erkenntnisse für deutsche Dentisten übertragbar.",
+  "title": "Zahnärzte unter Belastung: Ergonomie-Mangel verdreifacht Nacken- und Rückenschmerz-Risiko",
+  "sum": "Beobachtungsstudie mit 193 portugiesischen Zahnärzten zum Zusammenhang zwischen beruflichen Ergonomie- und körperlichen Einschränkungen und Muskelskelettstörungen (Nordic Musculoskeletal Questionnaire).",
+  "result": "Prävalenz im Nacken 65,3 %, unterer Rücken 60,1 %, Schultern 58,5 %, Handgelenke 42,5 %. Ergonomische oder körperliche Einschränkungen erhöhten Nacken- und Lumbalproblem-Risiko um etwa den Faktor 3. Körperliche Aktivität senkte Lumbalproblem-Risiko um etwa 50 %.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
   "pmid": "43227201",
   "journal": "PLoS One",
   "year": "2026",
