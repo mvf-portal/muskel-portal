@@ -1,5 +1,118 @@
 [
  {
+  "pmid": "43238673",
+  "journal": "J Funct Morphol Kinesiol",
+  "year": "2026",
+  "author": "Mylonas K et al.",
+  "pubdate": "09.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/jfmk11040519",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Länder (Griechenland), vergleichbares Rehabilitationssetting; klinische Bedeutsamkeit der kleinen Effekte unklar.",
+  "title": "Rumpftraining bei Sway-Back-Fehlhaltung: Kleine, anhaltende postulale Verbesserungen",
+  "sum": "Randomisierte Studie mit 48 Erwachsenen (45–60 Jahre) mit chronischen Nackenschmerzen oder Kniearthrose und Sway-Back-Fehlhaltung: Vergleich regionsspezifische Therapie (non-CORE) versus Therapie plus rumpfzentriertes Training (CORE) über 12 Sitzungen, Follow-up bis Woche 16.",
+  "result": "Sway-Back-Winkel sank um 1,79° (CORE) versus 0,90° (non-CORE), adjustierte Differenz −0,87° (95%-KI −1,26 bis −0,47; p<0,001), persistent nach 16 Wochen (−0,93°, 95%-KI −1,59 bis −0,27; p=0,044). Beckenneigung zeigte zusätzliche Verbesserungen nach CORE.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43238660",
+  "journal": "J Funct Morphol Kinesiol",
+  "year": "2026",
+  "author": "Gorce P et al.",
+  "pubdate": "01.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/jfmk11040506",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Europa, deutsche Gesundheitseinrichtungen, direkt anwendbares Thema für Versorgungsplanung.",
+  "title": "Arbeitsbedingte Muskelskelettstörungen bei europäischen Pflegekräften: 12-Monats-Prävalenz 79–84 %",
+  "sum": "Systematische Übersichtsarbeit und Metaanalyse: 15 Studien mit europäischen Pflegekräften zu 12-Monats-Prävalenz arbeitsassoziierter Muskelskelettstörungen (Screening in 5 Datenbanken bis 29.09.2026).",
+  "result": "Gesamtprävalenz 79,3 % (95%-KI 66,8–91,8 %, untransformiert) bis 84,0 % (70,2–92,1 %, logit). Lumbalgie 60,7–61,5 %, Nacken 48,5–49,2 %, Schulter 40,5–40,7 %. Heterogenität sehr hoch (I²=85,4–99,1 %), Sicherheit der Evidenz sehr niedrig. Einrichtungstyp assoziiert mit Ellenbogen- und Handgelenkstörungen; höheres Alter invers mit mehreren Ergebnissen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43237586",
+  "journal": "Mod Rheumatol",
+  "year": "2026",
+  "author": "Togashi T et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1093/mr/roag115",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan, vergleichbare Routineversorgung, begrenzte externe Übertragbarkeit auf deutsches System.",
+  "title": "TNF-Hemmer in der RA-Praxis: Ozoralizumab zeigt vergleichbare Wirksamkeit",
+  "sum": "Multizentrische retrospektive Kohortenstudie zu Wirksamkeit und Therapietreue von Ozoralizumab, Certolizumab Pegol und anderen TNF-Inhibitoren bei rheumatoider Arthritis in Japan.",
+  "result": "Von 801 Behandlungszyklen (97 mit Ozoralizumab, 82 mit Certolizumab Pegol, 622 mit anderen TNF-Inhibitoren) zeigten Retentionsanalysen keine signifikanten Unterschiede zwischen den Gruppen. Krankheitsaktivität verbesserte sich in allen Gruppen; Ozoralizumab war bei ungünstigeren Ausgangsbedingungen vergleichbar wirksam. Multiple-Imputation-Analyse deutete auf höhere Diskontinuierungsrisiken für Certolizumab Pegol hin.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43236845",
+  "journal": "EULAR Rheumatol Open",
+  "year": "2026",
+  "author": "Rausch Osthoff AK et al.",
+  "pubdate": "08.06.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.ero.2026.100199",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "EULAR-Mitglieder (Europa), deutsche Leitlinien, jedoch begrenzte Datenbasis für konkrete Empfehlungen.",
+  "title": "Interventionen gegen Sedentarität in Arthritis: Kein signifikanter Effekt auf gemessene Sitzdauer nachweisbar",
+  "sum": "Systematische Übersichtsarbeit und Metaanalyse: 7 randomisierte Studien (705 Teilnehmer) zu Interventionen zur Steigerung physischer Aktivität und/oder Reduktion von Sitzdauer bei entzündlicher Arthritis oder Arthrose; Messung gerätekalibrierter Sedentarität (Minuten pro Tag).",
+  "result": "Keine signifikanten Auswirkungen auf gemessene Sitzdauer (Differenz in der Veränderung −25,00 min/Tag; 95%-KI −62,54 bis 12,55). Subgruppenanalysen zeigten keine Unterschiede, ob Verhaltensänderungstechniken Sedentarität direkt, indirekt über physische Aktivität oder beides adressierten (p=0,83). Limitierte Evidenzbasis.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43236205",
+  "journal": "Front Immunol",
+  "year": "2026",
+  "author": "Hara K et al.",
+  "pubdate": "09.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3389/fimmu.2026.2029093",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Japan (Universitätskrankenhaus, 87 % aus einer Einrichtung), internationale Kohärenzmechanismen übertragbar.",
+  "title": "Residuelle Synovitis im Ultraschall nach 3 Monaten DMARD-Therapie prognostiziert radiographische Progression",
+  "sum": "Prospektive multizentrische Kohortenstudie: 224 biologische/zielgerichtete synthetische DMARD-Behandlungszyklen in 186 RA-Patienten; Grauwert-Synovitis und Power-Doppler an 22 Hand-/Handgelenksgelenken nach 3 Monaten, primäres Outcome 12-Monats-Veränderung im modifizierten Sharp-Score (mTSS).",
+  "result": "3-Monats-Grauwert-Synovitis assoziiert mit mTSS-Progression (adjustierte OR pro SD 1,97, 95%-KI 1,43–2,71), persistent nach Adjustierung für Baseline-Ultraschall und bei klinischer Remission (CDAI≤10; OR 1,94, 95%-KI 1,18–3,18). Power-Doppler nur mit Markerprogression (mTSS>3) assoziiert. Grauwert verbesserte Modellpassung, Diskriminanzgewinne moderat.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235987",
+  "journal": "Arthritis Rheumatol",
+  "year": "2026",
+  "author": "Toyoda T et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1002/art.70431",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Kohortendaten, nationales Gesundheitssystem, strukturelle Parallelen zu deutschen Versorgungsverhältnissen.",
+  "title": "Frühe TNF-Hemmer-Therapie in der RA senkt Therapieversager und Kosten",
+  "sum": "Kohortenstudie mit 342 Patienten: erste TNF-Hemmer-Induktion (12 Monate) mit csDMARD versus csDMARD-Standardtherapie über 5–10 Jahre Follow-up zur Häufigkeit schwer behandelbarer RA (D2TRA).",
+  "result": "TNF-Gruppe: D2TRA-Prävalenz nach 5 Jahren 0,9 % versus 7,0 % (aOR 0,09, p=0,022); anhaltende Remission nach 10 Jahren 61,7 % versus 45,2 % (aOR 1,92, p=0,013); jährliche Gesundheitskosten £1.109 versus £1.657 pro Patient; D2TRA-Patienten: £4.236 versus £1.060 für Nicht-D2TRA.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43229135",
   "journal": "BMC Musculoskelet Disord",
   "year": "2026",
