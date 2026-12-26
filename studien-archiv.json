@@ -1,5 +1,120 @@
 [
  {
+  "pmid": "43241181",
+  "journal": "Ann Rheum Dis",
+  "year": "2026",
+  "author": "Fu K et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.ard.2026.11.007",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Daten, vergleichbar zwischen Systemen; Übergewicht als modifizierbarer Risikofaktor relevant für deutsche Prävention.",
+  "title": "Globale Arthrosenlast wächst durch Demografie und Epidemiologie um 150 %",
+  "sum": "Systematische Analyse der globalen Krankheitslast durch Arthrose von 1990 bis 2023 anhand von Daten zu Inzidenz, Prävalenz und Lebensjahre mit Behinderung.",
+  "result": "2023 lebten 635,4 Millionen Menschen mit Arthrose; 22,4 Millionen Lebensjahre gingen verloren. Von 1990 bis 2023 stiegen Fälle um 147 % und Behinderungsjahre um 150 %. Bevölkerungswachstum (72,9 %), Alterung (17,3 %) und epidemiologischer Wandel (9,8 %) erklärten den Anstieg. Übergewicht verursachte 20,7 % der Arthrosebelastung, bei Knie 33,4 % und Hüfte 35,9 %. Kniearthrose machte 56,3 % der globalen Behinderungslast aus; Handarthrose stieg schnellsten an.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43237100",
+  "journal": "J Int Med Res",
+  "year": "2026",
+  "author": "Chen X et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1177/03000605261518057",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Meta-Analyse internationaler RCTs; kurzzeitige Effekte für Deutschland relevant, aber Langzeitsicherheit noch unklar.",
+  "title": "Methotrexat zeigt bescheidene Kurzzeit-Wirksamkeit bei Lupus in 12 RCTs",
+  "sum": "Systematische Übersicht und Metaanalyse von 12 randomisierten kontrollierten Studien (769 Teilnehmer) zur Wirksamkeit und Sicherheit von Methotrexat bei systemischem Lupus erythematosus.",
+  "result": "Nach 3 Monaten: Methotrexat senkte Lupus-Aktivitätsindex (mittlere Differenz −1,30; 95%-KI −2,18 bis −0,43), Blutsenkungsgeschwindigkeit, C-reaktives Protein, Immunglobuline A/G/M und erhöhte Komplement C3/C4 sowie Leukozytenzahl versus Kontrolle. Vier Studien (276 Teilnehmer) berichteten weniger Nebenwirkungen (OR 0,29; 95%-KI 0,14–0,57). Evidenzsicherheit gering; Langzeitdaten fehlen.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43236852",
+  "journal": "EULAR Rheumatol Open",
+  "year": "2026",
+  "author": "Primdahl J et al.",
+  "pubdate": "19.05.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.ero.2026.100191",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Europäischer Versorgungskontext, deutsche Rheumatologie-Fachgesellschaften adressiert; identifiziert Implementierungs-Engpass in Deutschland.",
+  "title": "Interprofessionelle, nichtpharmakologische Rheumatologie-Versorgung bleibt europaweit unzureichend",
+  "sum": "Narratives Position Paper zur Lücke zwischen Leitlinien-Empfehlungen für multidisziplinäre Betreuung rheumatologischer Erkrankungen und realer Implementierung in europäischen Gesundheitssystemen.",
+  "result": "Trotz starker Leitlinien-Empfehlungen für multiprofessionelle, biopsychosoziale Versorgung bleiben Zugang zu Krankengymnastik, Ergotherapie, Psychotherapie und Sozialarbeit in vielen Systemen fragmentiert oder unzureichend. Lücken führen zu unerfüllten Patientenbedürfnissen und suboptimalen Langzeitergebnissen. Barrieren sind strukturell, nicht motivational. Forderung nach gesetzlicher Lobbyarbeit und stärkerer Ressourcen-Allokation.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235989",
+  "journal": "Arthritis Rheumatol",
+  "year": "2026",
+  "author": "Hee JY et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1002/art.70425",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australische-britische Kohort, Mechanismen übertragbar; mögliche zukünftige Biomarker für Therapie-Versagen bei früher RA.",
+  "title": "TIGIT+-Th-Zellen in Blut vorhersagbar für schlechte csDMARD-Reaktion bei früher RA",
+  "sum": "Zwei Kohorten früher RA (Kohort 1 n=21, Kohort 2 n=26), naiv für Therapie, behandelt mit csDMARDs über 6-12 Monate; CD4+-T-Zellprofil per spektralem Flow und Tetramer-Spezifitäten, Synovialgewebe per Raumproteomik und Transcriptomik.",
+  "result": "Zirkulierende CD4+CXCR5−PD1+ Peripheral-Helper-T-Zellen (Tph) einschließlich Citrullin-Vimentin-reaktiver und TIGIT+PD1+ Tph waren erhöht bei moderater/hoher Erkrankungsaktivität. Remission war assoziiert mit niedrigen Tfh/zit-vimentin-Tfh. Nicht-Responder zeigten persistierende Tph/Tfh in synovialen Keimzentrum-ähnlichen Aggregaten. TIGIT+Tph-Gene reflektierten B-Zell-Aktivierung und Lymphknoten-Ausreißen.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43228447",
+  "journal": "Lupus Sci Med",
+  "year": "2026",
+  "author": "Arriens C et al.",
+  "pubdate": "21.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1136/lupus-2026-002172",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Clinical Trial, Phase II",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Randomisierte Phase-2-Daten; bei positiver Phase 3 relevant für Therapieoption mit lupusassoziierter Hautentzündung in Deutschland.",
+  "title": "Deucravacitinib lindert kutane Lupus-Manifestationen: 69,6 % erreichen 50%-Verbesserung",
+  "sum": "Post-hoc-Analyse der randomisierten Phase-2-PAISLEY-Studie mit 101 Patienten mit Lupus-Hautentzündung (Baseline-CLASI-A ≥10), 48 Wochen Behandlung mit Deucravacitinib oder Placebo, Bewertung nach standardisiertem Schweregrad-Index.",
+  "result": "Bei 48 Wochen: Mit Deucravacitinib 3 mg zweimal täglich erreichten 69,6 % CLASI-50 (50%-Verbesserung), 65,2 % CLASI-70, 30,4 % CLASI-90, 21,7 % CLASI-100 versus Placebo 16,7 %, 8,3 %, 4,2 %, 4,2 %. Trennung von Placebo ab Woche 4. Verbesserungen erstreckt sich über alle Hautmanifestations-Subtypen und SLEDAI-2K-Mukokutanbereich.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43196990",
+  "journal": "J Am Acad Orthop Surg Glob Res Rev",
+  "year": "2026",
+  "author": "Zhang D et al.",
+  "pubdate": "01.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.5435/JAAOSGlobal-D-26-00190",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK Biobank, vergleichbare Sozialversicherung; Erkenntnisse für Präventions- und Monitoringstrategien in Deutschland übertragbar.",
+  "title": "Frühe Wechseljahre erhöhen Wirbelsäulenarthrose-Risiko um 40 %",
+  "sum": "Prospektive Kohortenstudie mit 42.407 postmenopausalen Frauen aus UK Biobank, davon 1.410 (3,3 %) mit vorzeitigen Wechseljahren, verfolgt über Median 13,7 Jahre auf Wirbelsäulenarthrose.",
+  "result": "Frühe Menopause war mit erhöhtem Wirbelsäulenarthrose-Risiko assoziiert (Hazard Ratio 1,40; 95%-KI 1,13–1,73). Nach 11 Jahren betrug die kumulative Inzidenz 5,18 % versus 3,46 % (Risikodifferenz 1,72 %). Chirurgische Menopause zeigte höheres Risiko (HR 1,75) als natürliche. Jüngere Frauen und solche mit Übergewicht oder zentraler Adipositas hatten stärkere Assoziationen.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43238673",
   "journal": "J Funct Morphol Kinesiol",
   "year": "2026",
