@@ -1,5 +1,118 @@
 [
  {
+  "pmid": "43242632",
+  "journal": "Clin Exp Rheumatol",
+  "year": "2026",
+  "author": "Manfrè V et al.",
+  "pubdate": "23.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.55563/clinexprheumatol/q0ts68",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien, europäisches Versicherungssystem; Biopsie-Stratifizierung in Routinepraxis anwendbar",
+  "title": "Parotis-Ultraschall und persistierende Schwellung erkennen Lymphom bei Sjögren-Patienten",
+  "sum": "Retrospektive Einzelzenter-Studie von 68 Sjögren-Patienten mit Ohrspeicheldrüsen-Ultraschall und Stanzbiopsie zur Unterscheidung von Lymphom von nicht-lymphomatösen Läsionen zwischen Januar 2019 und Oktober 2026.",
+  "result": "29 Patienten hatten Lymphom, 39 nicht-lymphomatöse Läsionen. In multivariater Analyse waren dominante intraparenchymale Läsionen (aOR 6,63; 95%-KI 2,24–22,27; p=0,00049) und persistierende Schwellung (aOR 3,66; 95%-KI 1,18–12,38; p=0,0239) unabhängig mit Lymphom assoziiert. OMERACT-Scores diskriminierten Lymphom nicht von nicht-lymphomatöser Erkrankung (p=0,687).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43242624",
+  "journal": "Clin Exp Rheumatol",
+  "year": "2026",
+  "author": "Polyzou M et al.",
+  "pubdate": "23.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.55563/clinexprheumatol/ndf3fb",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Griechenland; europäische Methoden; Ultraschall als praktisches Screening-Tool in der Rheumatologie",
+  "title": "Sjögren-Handgelenkbeteiligung: Ultraschall erkennt Entzündung besser als Radiografie",
+  "sum": "Querschnittstudie mit 75 Sjögren-Patienten, die zur Ermittlung klinischer, immunologischer und radiologischer Muster der Handgelenkbeteiligung untersucht wurden. 14 Patienten erhielten zusätzliche Ultraschalluntersuchungen.",
+  "result": "70 % der Patienten zeigten Gelenkbeteiligung (25 % Synovitis, 45 % Arthralgien). Anti-CCP-Antikörper waren bei 36,8 % mit Synovitis assoziiert (versus 10,9 % ohne; p=0,027). Ultraschall übertraf Radiografie in der Detektion von Osteoarthritis (92,9 % vs. 43 %), aktiver Entzündung (28,6 %) und Weichteilverschleiß. Degenerative Befunde waren bei 78,9 % mit Synovitis vorhanden.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43241941",
+  "journal": "Lupus Sci Med",
+  "year": "2026",
+  "author": "Zolio L et al.",
+  "pubdate": "25.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1136/lupus-2026-002240",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien, europäisches NHS-System; etablierter Index; Behandlungszielkontrolle in Routineversorgung",
+  "title": "BILAG-2004-basierte niedrige Lupus-Krankheitsaktivität senkt Schübe und Sterblichkeit",
+  "sum": "Retrospektive Kohortenstudie an der University College London (2011–2024) mit 623 Lupus-Patienten und 9.819 Visiten zur Definition und Validierung eines modifizierten LLDAS-Konstrukts unter Verwendung des BILAG-2004-Index.",
+  "result": "42,8 % der Visiten erfüllten die modifizierte LLDAS-Definition (BM-LLDAS). Patienten in BM-LLDAS für ≥50 % der Nachbeobachtungszeit hatten weniger Schübe (HR 0,37; 95%-KI 0,31–0,44; p<0,001) und niedrigere Sterblichkeit (HR 0,27; 95%-KI 0,12–0,57; p=0,001). Unterschiedliche Outcomes wie SLE-Schäden wurden nicht signifikant reduziert (HR 0,66; p=0,07).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43241123",
+  "journal": "RMD Open",
+  "year": "2026",
+  "author": "Garcia-Dorta A et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1136/rmdopen-2026-007103",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Spanien, vergleichbares europäisches Versicherungssystem; Unterscheidung UCTD/SLE relevant für Schwangerenberatung",
+  "title": "Schwangerschaft bei undifferenzierter Bindegewebserkrankung versus SLE: weniger ungünstige Schwangerschaftsergebnisse",
+  "sum": "Retrospektive Kohortenstudie zu Schwangerschaftsergebnissen bei Frauen mit undifferenzierter Bindegewebserkrankung (UCTD) versus systemischem Lupus erythematosus (SLE) an zwei spanischen Universitätskliniken von 2005–2023.",
+  "result": "Patienten mit UCTD hatten ein signifikant niedrigeres Risiko ungünstiger Schwangerschaftsergebnisse (OR 0,45; 95%-KI 0,25–0,79) und von Fehlgeburten vor der 10. Woche (OR 0,46; 95%-KI 0,22–0,96) im Vergleich zu SLE-Patienten. Anti-dsDNA-Antikörper waren unabhängig mit erhöhtem Risiko ungünstiger Ergebnisse in der SLE-Gruppe assoziiert (OR 2,84; 95%-KI 1,22–6,65). 19 % der UCTD-Patienten entwickelten eine definierte Bindegewebserkrankung während der Nachbeobachtung.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43241071",
+  "journal": "Lupus Sci Med",
+  "year": "2026",
+  "author": "Quintana R et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1136/lupus-2026-002336",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Lateinamerika, vergleichbares Infektionsrisiko; Recalibration vor Individualrisiko-Schätzung nötig",
+  "title": "SLESIS-R-Infektions-Risikoscore validiert in großer lateinamerikanischer Lupus-Kohorte",
+  "sum": "Externe Validierungsstudie des SLESIS-R-Scores zur Vorhersage schwerwiegender Infektionen (mit Hospitalisierung) an 43 Zentren aus zehn lateinamerikanischen Ländern mit 1.016 SLE-Patienten.",
+  "result": "20,5 % der Patienten (208/1.016) entwickelten schwerwiegende Infektionen im ersten Jahr. Der SLESIS-R zeigte ausgezeichnete Diskriminierung (AUC 0,901; 95%-KI 0,881–0,922). Ein Score ≥8 erbrachte optimale Balance mit 82,7 % Sensitivität, 87,5 % Spezifität und positivem Likelihood-Ratio von 6,6. Das ursprüngliche Modell unterschätzte aber das absolute Risiko (observed/expected 5,19).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43240838",
+  "journal": "Exp Gerontol",
+  "year": "2026",
+  "author": "Fang P et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.exger.2026.113431",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England, Europa, USA; ressourcenschonendes Tool; keine DXA-Bildgebung erforderlich",
+  "title": "Einfaches Sechs-Variablen-Modell sagt Osteoporoserisiko in Primärversorgung voraus",
+  "sum": "Entwicklung und externe Validierung eines multivariaten Risiko-Vorhersagemodells für ärztlich diagnostizierte Neuauftreten-Osteoporose (nicht DXA-bestätigt) mit Daten aus ELSA, SHARE und HRS, insgesamt 31.486 Teilnehmer mit 3.457 Fällen.",
+  "result": "Das vereinfachte Sechs-Variablen-Modell (Logistische Regression mit nur routinemäßig verfügbaren Daten) erzielte im HRS eine AUC von 0,74 (95%-KI 0,72–0,75). Sex und Griffstärke waren die einflussreichsten Prädiktoren (SHAP-Analyse). Modell zeigte vergleichbare oder bessere Diskriminierung und Kalibrierung als Machine-Learning-Modelle in der externen Validierung.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43241181",
   "journal": "Ann Rheum Dis",
   "year": "2026",
