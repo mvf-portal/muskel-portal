@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43243321",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Backhouse M et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1136/bmjopen-2026-128466",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "errata": [],
+  "transfer": "UK-NHS-Studie, direkt übertragbar auf deutsche Podologie und Orthopädie in Praxen und Kliniken.",
+  "title": "Steifere Schuheinlagen gegen Großzehenschmerzen: UK-Studie zu Kohlefaser-Orthesen",
+  "sum": "Randomisierte kontrollierte Studie zur Wirksamkeit von Kohlefaser-Schuheinlagen vs. Sham-Einlagen bei schmerzhafter Arthrose des ersten Mittelfußgelenks in 30 NHS-Zentren.",
+  "result": "Studienprogramm mit 438 Teilnehmern, 12-monatige Intervention, primärer Endpunkt: Fußfunktion nach 3 Monaten (Manchester-Oxford Foot Questionnaire). Sekundäre Endpunkte: Schmerzintensität, Lebensqualität, Therapieadhärenz, Ressourcennutzung. Embedded Health-Economic-Analyse geplant.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43242631",
+  "journal": "Clin Exp Rheumatol",
+  "year": "2026",
+  "author": "Dal Pozzolo R et al.",
+  "pubdate": "22.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.55563/clinexprheumatol/p0037m",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Italien, europäisches System, vergleichbar mit deutschem Rheuma-Register und Versorgung.",
+  "title": "Komorbiditäten bei Sjögren-Syndrom: Verbindungen zu Symptomen und Serologie",
+  "sum": "Multizentrische italienische Kohortenstudie (GRISS-Register) zur Assoziation von fünf Komorbiditäten mit klinischen und serologischen Merkmalen des Sjögren-Syndroms.",
+  "result": "Autoimmunthyreoiditis 21,4 %, Fibromyalgie 10,7 %, Malignität 8,0 %, schwere Infekte 3,7 %, Zöliakie 2,2 %. Fibromyalgie assoziiert mit höherem ESSPRI (adjustierte OR 1,67 pro Punkt, 95%-KI 1,32–2,11) und niedrigerem ESSDAI (OR 0,73, 0,54–0,97). Schwere Infekte mit erhöhtem Risiko für sechs extraglanduläre ESSDAI-Domänen (adjustierte OR 1,92–4,46).",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43242628",
+  "journal": "Clin Exp Rheumatol",
+  "year": "2026",
+  "author": "Liang X et al.",
+  "pubdate": "22.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.55563/clinexprheumatol/prjq8g",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber international anwendbare Stratifizierung für deutsche Rheumatologie-Praxis.",
+  "title": "Rheumafaktor definiert B-Zell-Phänotyp mit gezieltem Organ-Schaden bei Sjögren-Syndrom",
+  "sum": "Chinesische Kohortenstudie (n=11.109 mit interpretierbarem Rheumafaktor-Status) zur Assoziation von Rheumafaktor-Positivität mit Phänotypen und Organschäden beim Sjögren-Syndrom.",
+  "result": "Rheumafaktor-positiv: 40,3 %. Höheres IgG (18,4 vs. 15,8 g/L; SMD 0,51), höherer ESSDAI (adjustierte Differenz 1,04, 95%-KI 0,65–1,43). Nach FDR-Korrektur assoziiert mit Augen-Schaden (OR 1,25, 1,16–1,36) und Nieren-Schaden (OR 1,61, 1,34–1,93), nicht mit allgemeinem systemischen Schaden.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43242602",
+  "journal": "Age Ageing",
+  "year": "2026",
+  "author": "Zhang S et al.",
+  "pubdate": "30.11.2026",
+  "added": "26.12.2026",
+  "doi": "10.1093/ageing/afag368",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Chinesisches Versicherungssystem; Ergebnis relevant für Evidenz-Bewertung in Deutschland.",
+  "title": "Traditionelle chinesische Medizin zusätzlich zu Standard-Osteoporose-Therapie senkt Frakturrisiko nicht",
+  "sum": "Chinesische populationsbasierte Kohortenstudie (n=89.641) zu Fracture-Risiko bei älteren Patienten mit Osteoporose, behandelt mit oder ohne Zusatz von chinesischen Patent-Medikamenten.",
+  "result": "CPM-Gruppe: n=2.893, Nicht-CPM: n=86.748. Hauptosteoporose-Fraktur: HR 1,01 (95%-KI 0,84–1,23); Hüft-Fraktur: HR 0,91 (0,63–1,30); Nicht-Hüft-NV: HR 0,99 (0,79–1,25). Keine statistisch signifikante Reduktion des Frakturrisikos mit CPM-Zusatz.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43240216",
+  "journal": "J Strength Cond Res",
+  "year": "2026",
+  "author": "Funk S et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1519/JSC.0000000000005752",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Israelische Verteidigungsstreitkräfte; Früherkennung durch Wearables übertragbar auf deutsche Spitzensport- und Militär-Rehabilitation.",
+  "title": "Smartwatch-Daten prognostizieren Muskelskelett-Verletzungen im Militär-Training mit 83 % Genauigkeit",
+  "sum": "Prospektive Kohortenstudie mit 30 Spezialeinheiten-Soldaten über 22 Wochen unter kontinuierlicher Smartwatch-Überwachung (Herzfrequenz, Schlaf, Distanz, Stress) zur Prognose von Muskelskelett-Verletzungen.",
+  "result": "70 % Verletzungsrate. Verletzte Gruppe zeigte niedrigere tägliche Distanz (standardisiert -0,21 vs. 0,00), mehr Ruhe/minimale Aktivität (Zone 0: 0,24 vs. -0,07), weniger Hochleistung (Zone 2+: -0,18 vs. 0,20), kürzerer Schlaf (-0,12 vs. 0,02), höherer Stress (0,05 vs. -0,11), alle p<0,05. Prognose-Modell: 83 % Genauigkeit, Precision 0,82, Recall 0,79, F1 0,81 eine Woche vor Verletzung.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43202436",
+  "journal": "Clin Exp Rheumatol",
+  "year": "2026",
+  "author": "Dahl MLN et al.",
+  "pubdate": "14.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.55563/clinexprheumatol/basgi8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Dänemark, europäisches Gesundheitssystem, Früherkennung relevant für deutsche Rheuma-Prävention.",
+  "title": "Anti-Ro52-Antikörper prognostizieren Sjögren-Syndrom bis 12 Jahre vorher",
+  "sum": "Dänische Rückblick-Kohortenstudie (Blutspender-Studie) mit Bestimmung von anti-Ro52- und anti-TRIM21-Antikörpern vor Diagnose von Bindegewebserkrankungen.",
+  "result": "Anti-Ro52 bei 20,7 % der späteren Fälle vs. 2,0 % der Kontrollen detektiert; median 15,6 vs. 0,045 Antikörper-Reaktivität. Anti-Ro52-Positivität assoziiert mit erhöhtem Risiko für Sjögren-Syndrom (RR 2,77, 95%-KI 1,38–5,34; p=0,006). Antikörper teilweise 12 Jahre vor Diagnose nachweisbar.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
   "pmid": "43242632",
   "journal": "Clin Exp Rheumatol",
   "year": "2026",
