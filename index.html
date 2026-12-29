@@ -2418,18 +2418,18 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "29. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "29. Dez. 2026, 05:27 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Depress Anxiety", year:"2026", pmid:"43248523",
-    author:"Sun KB et al.", pubdate:"25.12.2026",
-    added:"28.12.2026", doi:"10.1155/da/5909094",
+    journal:"EClinicalMedicine", year:"2026", pmid:"43249989",
+    author:"Arunasalam A et al.", pubdate:"08.12.2026",
+    added:"28.12.2026", doi:"10.1016/j.eclinm.2026.104376",
     pubtype:["Journal Article"], errata:[],
-    title:"Polyartikuläre Arthrose mit Multisite-Schmerz erhöht Depressionsrisiko deutlich",
-    sum:"In 101.492 UK-Biobank-Teilnehmern mit Arthrose zeigte polyartikuläre Arthrose die stärkste Assoziation mit Depression: Patienten mit hoher Symptombelastung und Multisite-Schmerz hatten deutlich höhere Depressions-Inzidenz als solche mit einzelnen betroffenen Gelenken.",
-    result:"Polyartikuläre Arthrose und hohe Symptombelastung waren signifikant mit neuaufgetretener Depression assoziiert; proteinische Signaturen deuteten auf metabolische Dysregulation und oxidativen Stress als biologische Mechanismen. 5-Jahres-AUC von 0,628 im klinischen Modell stieg mit Proteinmarkern auf 0,853.",
-    transfer:"UK-Biobank mit vollständiger Nachverfolgung, vergleichbare Versicherungssysteme mit Großbritannien"
+    title:"Psychischer Stress und Infekte sind Schub-Trigger, Ruhe und Achtsamkeit schützen vor Flares",
+    sum:"1.581 Patienten mit systemischen Autoimmunerkrankungen berichteten Schub-Auslöser und -Präventoren in Online-Umfrage. Die stärksten Trigger waren Überanstrengung, Trauer/Trauma und Infekte; stärkste Präventoren waren Wärmeanwendung, Achtsamkeit und regelmäßiger Schlaf.",
+    result:"Überanstrengung (Mittel -1,42), Trauer/Trauma (-1,32), Infekte (-1,32) und psychischer Stress (-1,24) waren die stärksten Flare-Trigger. Wärmeanwendung (0,79), Achtsamkeit (0,78), Flüssigkeitszufuhr (0,78) und Schlafregularität (0,65) am stärksten schützend. Einige Faktoren (Schwangerschaft, Immunmodulatoren) zeigten bimodale Verteilungen.",
+    transfer:"Internationale Online-Erhebung mit Patienten-Co-Produktion, Erkenntnisse unabhängig von Gesundheitssystem"
   },
   {
     journal:"Patient Prefer Adherence", year:"2026", pmid:"43249290",
@@ -2452,6 +2452,16 @@ const STUDIES = [
     transfer:"UK-Biobank mit vollständiger Nachverfolgung, vergleichbare epidemiologische Datenerfassung"
   },
   {
+    journal:"Depress Anxiety", year:"2026", pmid:"43248523",
+    author:"Sun KB et al.", pubdate:"25.12.2026",
+    added:"28.12.2026", doi:"10.1155/da/5909094",
+    pubtype:["Journal Article"], errata:[],
+    title:"Polyartikuläre Arthrose mit Multisite-Schmerz erhöht Depressionsrisiko deutlich",
+    sum:"In 101.492 UK-Biobank-Teilnehmern mit Arthrose zeigte polyartikuläre Arthrose die stärkste Assoziation mit Depression: Patienten mit hoher Symptombelastung und Multisite-Schmerz hatten deutlich höhere Depressions-Inzidenz als solche mit einzelnen betroffenen Gelenken.",
+    result:"Polyartikuläre Arthrose und hohe Symptombelastung waren signifikant mit neuaufgetretener Depression assoziiert; proteinische Signaturen deuteten auf metabolische Dysregulation und oxidativen Stress als biologische Mechanismen. 5-Jahres-AUC von 0,628 im klinischen Modell stieg mit Proteinmarkern auf 0,853.",
+    transfer:"UK-Biobank mit vollständiger Nachverfolgung, vergleichbare Versicherungssysteme mit Großbritannien"
+  },
+  {
     journal:"Front Public Health", year:"2026", pmid:"43248014",
     author:"Huang H et al.", pubdate:"11.12.2026",
     added:"28.12.2026", doi:"10.3389/fpubh.2026.1935279",
@@ -2462,14 +2472,14 @@ const STUDIES = [
     transfer:"Prospektive Kohortenstudien, Ergebnisse vom individuellen Lebensstil unabhängig von Gesundheitssystem"
   },
   {
-    journal:"EClinicalMedicine", year:"2026", pmid:"43249989",
-    author:"Arunasalam A et al.", pubdate:"08.12.2026",
-    added:"28.12.2026", doi:"10.1016/j.eclinm.2026.104376",
+    journal:"Front Endocrinol (Lausanne)", year:"2026", pmid:"43246622",
+    author:"Yang K et al.", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fendo.2026.1980913",
     pubtype:["Journal Article"], errata:[],
-    title:"Psychischer Stress und Infekte sind Schub-Trigger, Ruhe und Achtsamkeit schützen vor Flares",
-    sum:"1.581 Patienten mit systemischen Autoimmunerkrankungen berichteten Schub-Auslöser und -Präventoren in Online-Umfrage. Die stärksten Trigger waren Überanstrengung, Trauer/Trauma und Infekte; stärkste Präventoren waren Wärmeanwendung, Achtsamkeit und regelmäßiger Schlaf.",
-    result:"Überanstrengung (Mittel -1,42), Trauer/Trauma (-1,32), Infekte (-1,32) und psychischer Stress (-1,24) waren die stärksten Flare-Trigger. Wärmeanwendung (0,79), Achtsamkeit (0,78), Flüssigkeitszufuhr (0,78) und Schlafregularität (0,65) am stärksten schützend. Einige Faktoren (Schwangerschaft, Immunmodulatoren) zeigten bimodale Verteilungen.",
-    transfer:"Internationale Online-Erhebung mit Patienten-Co-Produktion, Erkenntnisse unabhängig von Gesundheitssystem"
+    title:"Zirkadiane Störung erhöht Gichtrisiko um das Doppelte",
+    sum:"In dieser prospektiven Kohortenstudie von 345.750 britischen Teilnehmern wurden Assoziationen zwischen zirkadianer Dysfunction (CircS) und Gichtinzidenz, molekulare Mechanismen und genetische Modifikationen untersucht.",
+    result:"CircS war mit erhöhtem Gichtrisiko assoziiert (Hazard Ratio 2,02; 95%-KI 1,77–2,30). Proteomic-Analysen identifizierten Überlappungen in Fettstoffwechsel, PPAR-Signalisierung, Zytokin-Signalisierung und Glutathion-Metabolismus. Mediation-Analysen zeigten neun Biomarker mit signifikanten indirekten Effekten (mediierte Anteile 4,40–64,28%).",
+    transfer:"UK Biobank, vergleichbar mit europäischen Kohorten"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2484,7 +2494,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-1
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "28.12.2026";
+const ZUL_STAND = "29.12.2026";
 const ZUL_EIGENE = 14;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 2;

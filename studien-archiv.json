@@ -91,6 +91,24 @@
   "aufgenommen": "2026-12-29"
  },
  {
+  "pmid": "43246622",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Yang K et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fendo.2026.1980913",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK Biobank, vergleichbar mit europäischen Kohorten",
+  "title": "Zirkadiane Störung erhöht Gichtrisiko um das Doppelte",
+  "sum": "In dieser prospektiven Kohortenstudie von 345.750 britischen Teilnehmern wurden Assoziationen zwischen zirkadianer Dysfunction (CircS) und Gichtinzidenz, molekulare Mechanismen und genetische Modifikationen untersucht.",
+  "result": "CircS war mit erhöhtem Gichtrisiko assoziiert (Hazard Ratio 2,02; 95%-KI 1,77–2,30). Proteomic-Analysen identifizierten Überlappungen in Fettstoffwechsel, PPAR-Signalisierung, Zytokin-Signalisierung und Glutathion-Metabolismus. Mediation-Analysen zeigten neun Biomarker mit signifikanten indirekten Effekten (mediierte Anteile 4,40–64,28%).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43243321",
   "journal": "BMJ Open",
   "year": "2026",
