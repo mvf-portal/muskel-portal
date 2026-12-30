@@ -1,5 +1,97 @@
 [
  {
+  "pmid": "43253525",
+  "journal": "J Clin Rheumatol",
+  "year": "2026",
+  "author": "Hashimoto T et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1097/RHU.0000000000002428",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan, vergleichbares Rheumatologie-Setting; Praxisrelevanz für Sequenztherapie",
+  "title": "Tocilizumab nach JAK-Inhibitor-Versagen: 47,6 % ACR20-Response nach 12 Wochen",
+  "sum": "Prospektive multizentrische Beobachtungsstudie von 42 RA-Patienten, die von JAK-Inhibitoren auf subkutanes Tocilizumab wechselten; ACR-Response und Remission primäre Endpunkte.",
+  "result": "ACR20-Response nach 12 Wochen 47,6 % (95%-CI 33,4–62,3 %), nach 52 Wochen 47,6 % (ACR50 38,1 %), CDAI-Remission 19,0 %. 52-Wochen-Retentionsrate 68,7 %. Höhere Baseline-Entzündungsmarker und CDAI assoziiert mit Response.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43253026",
+  "journal": "Acta Orthop",
+  "year": "2026",
+  "author": "Skov TB et al.",
+  "pubdate": "28.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.2340/17453674.2026.47380",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Dänemark, vergleichbares europäisches Registersystem; Modell für EPRD-Validierung",
+  "title": "Datenqualität des Dänischen Hüftendoprothesenregisters: 99,5 % Konkordanz bei Implantatvariablen",
+  "sum": "Validierung von 1.985 primären Hüftendoprothesen aus dem Dänischen Register gegen Originalunterlagen: Positive Predictive Value für Indikation, Lateralität und Implantatvariablen bestimmt.",
+  "result": "PPV für primäre Hüft-TEP 99,5 % (95%-CI 99,1–99,8), für Indikation 92,5 %, für Implantatzusammensetzung 95–99 %. ASA-Score und BMI zeigten geringere Konkordanz (83,5 % bzw. 84,6 %). Registerqualität ist hoch und erlaubt valide Auswertungen zu Implantaten und Outcomes.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251403",
+  "journal": "J Orthop Sci",
+  "year": "2026",
+  "author": "Lin BH et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1016/j.jos.2026.12.003",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Metaanalyse internationaler RCTs; Effektivität beider Techniken belegt",
+  "title": "Thermale vs. gepulste Radiofrequenzablation bei Kniearthrose: 3,0 Punkte Schmerzreduktion nach 6 Monaten",
+  "sum": "Metaanalyse von 15 randomisierten Studien zu thermaler (TRFA/CRFA) und gepulster (PRFA) Radiofrequenzablation gegen Kontrolle bei Kniearthrose; standardisierte Mitteldifferenzen für Schmerz berechnet.",
+  "result": "TRFA/CRFA reduzierte Schmerz stärker als PRFA: SMD bei 6 Monaten −3,00 (95%-CI −4,56 bis −1,45) vs. −0,47 (95%-CI −1,14 bis 0,19). TRFA/CRFA superior in allen Zeitfenstern. K/L-III-IV-Patienten profitierten bei CRFA stärker.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251106",
+  "journal": "J Am Acad Orthop Surg Glob Res Rev",
+  "year": "2026",
+  "author": "Navarro M et al.",
+  "pubdate": "01.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.5435/JAAOSGlobal-D-26-00183",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Spanien, universitäres Setting; digitale Versorgung reduziert Schwellenschwäche für Nachsorge",
+  "title": "Chatbot-gestützte Rehabilitation nach Reverse-Shoulder-TEP: Bessere ROM und Constant-Score nach 1 Jahr",
+  "sum": "1-Jahres-Follow-up einer randomisierten Studie zu Chatbot-assistierter Heim-Rehabilitation (n=Intervention, n=Kontrolle mit Standard-Ambulantrehabilitation) nach Reverse-Shoulder-Arthroplastie.",
+  "result": "Experimentalgruppe zeigte größere ROM-Verbesserung: Flexion 125° vs. 110°, Abduktion 79° vs. 72°. QuickDASH-Scores niedriger (besser), Constant-Scores höher. Zufriedenheit in beiden Gruppen hoch, aber Experimentalgruppe signifikant höher.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43248629",
+  "journal": "Cureus",
+  "year": "2026",
+  "author": "Kapoor C et al.",
+  "pubdate": "25.11.2026",
+  "added": "28.12.2026",
+  "doi": "10.7759/cureus.120277",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Indien, 30-Patient-Kohorte; Ergebnis zeigt Effekt, Vergleichsgruppe fehlt",
+  "title": "Öffnende Tibiakopfosteotomie bei Kniearthrose: VAS-Schmerz sinkt von 6,92 auf 0,66",
+  "sum": "Prospektive Kohortenstudie von 30 Patienten (31–50 Jahre) mit medialkompartimentärer Gonarthrose (K/L II–III) nach medialer öffnender Osteotomie mit autologem Beckenkammspan; KSS und KOOS primäre Outcomes.",
+  "result": "VAS-Schmerz präoperativ 6,92 ± 0,60 → 6 Monate 0,66 ± 0,55 (p<0,0001). KSS stieg von 104,36 ± 12,21 auf 155,81 ± 14,92 (p<0,0001), 93,3 % erreichten gutes/exzellentes KSS-Ergebnis. Varus-Korrektur 96,7 %. Komplikationen 10 % (Residualschmerz).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43249989",
   "journal": "EClinicalMedicine",
   "year": "2026",
