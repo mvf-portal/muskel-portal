@@ -2418,7 +2418,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "31. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "31. Dez. 2026, 05:27 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2430,6 +2430,16 @@ const STUDIES = [
     sum:"Randomisierte kontrollierte Studie mit 98 Knien (49 pro Gruppe), die BMAC-Injektion mit Hyaluronsäure über 5 Jahre verglich.",
     result:"Nach 5 Jahren war der Anteil fehlgeschlagener Behandlungen in der BMAC-Gruppe 53,1% und in der HA-Gruppe 63,3% (nicht signifikant); der Anteil mit IKDC MCID-Verbesserung lag bei 28,6% (BMAC) vs. 24,5% (HA). Beide Verfahren zeigten klinische Besserung bis 24 Monate, danach Rückgang zu Ausgangswerten.",
     transfer:"Vergleichbare europäische Versorgungsrealität; randomisierte Studie mit langem Followup"
+  },
+  {
+    journal:"Clin Med Insights Arthritis Musculoskelet Disord", year:"2026", pmid:"43255836",
+    author:"Ibrahim T et al.", pubdate:"17.12.2026",
+    added:"30.12.2026", doi:"10.1177/11795441261515100",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Filgotinib verbessert Rheumatoide Arthritis, ACR20-Respons bei 100–200 mg signifikant",
+    sum:"Systematische Übersicht und Metaanalyse von 6 randomisierten kontrollierten Studien zum JAK1-Inhibitor Filgotinib bei RA.",
+    result:"Nach 12 Wochen: ACR20-Response unter Filgotinib vs. Kontrolle RR 1,57 (95% CI 1,33–1,87); Dosis-spezifisch signifikant bei 100 mg (RR 1,65) und 200 mg (RR 1,66), nicht bei 50 mg (RR 1,68, p nicht signifikant). HAQ-DI Verbesserung: MD –0,22 (95% CI –0,39 bis –0,05). Ernsthafte unerwünschte Ereignisse nicht signifikant erhöht (RR 1,27, 95% CI 0,83–1,93).",
+    transfer:"Metaanalyse europäischer und internationaler RCTs; arzneimitteltherapie bei RA"
   },
   {
     journal:"Osteoarthritis Cartilage", year:"2026", pmid:"43254213",
@@ -2452,16 +2462,6 @@ const STUDIES = [
     transfer:"Australien, vergleichbare Versorgungsrealität; identifiziert Anwendungspunkte für Trainingsadheränz"
   },
   {
-    journal:"Clin Med Insights Arthritis Musculoskelet Disord", year:"2026", pmid:"43255836",
-    author:"Ibrahim T et al.", pubdate:"17.12.2026",
-    added:"30.12.2026", doi:"10.1177/11795441261515100",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Filgotinib verbessert Rheumatoide Arthritis, ACR20-Respons bei 100–200 mg signifikant",
-    sum:"Systematische Übersicht und Metaanalyse von 6 randomisierten kontrollierten Studien zum JAK1-Inhibitor Filgotinib bei RA.",
-    result:"Nach 12 Wochen: ACR20-Response unter Filgotinib vs. Kontrolle RR 1,57 (95% CI 1,33–1,87); Dosis-spezifisch signifikant bei 100 mg (RR 1,65) und 200 mg (RR 1,66), nicht bei 50 mg (RR 1,68, p nicht signifikant). HAQ-DI Verbesserung: MD –0,22 (95% CI –0,39 bis –0,05). Ernsthafte unerwünschte Ereignisse nicht signifikant erhöht (RR 1,27, 95% CI 0,83–1,93).",
-    transfer:"Metaanalyse europäischer und internationaler RCTs; arzneimitteltherapie bei RA"
-  },
-  {
     journal:"Front Immunol", year:"2026", pmid:"43247062",
     author:"Jakuszko K et al.", pubdate:"11.12.2026",
     added:"28.12.2026", doi:"10.3389/fimmu.2026.1973388",
@@ -2471,20 +2471,30 @@ const STUDIES = [
     result:"ETAR-Antikörper waren häufiger in der LN-Gruppe (80,8% vs. 54,6%, p=0,013); beide Antikörper zeigten höhere Konzentrationen bei LN. Interstitielle Fibrose trat auf in 78,1% der AT1R-positiven und 71,8% der ETAR-positiven Patienten, aber nur in 21,9% bzw. 28,1% der Negativen. Patienten mit beiden Antikörpern und Fibrose hatten signifikant schlechtere Nierenfunktion (p=0,006).",
     transfer:"Polen und Deutschland, europäisches Gesundheitssystem; biomarkerbasierteLupusdokumentation"
   },
+  {
+    journal:"Osteoarthritis Cartilage", year:"2026", pmid:"43234263",
+    author:"Lambert JM et al.", pubdate:"23.12.2026",
+    added:"23.12.2026", doi:"10.1016/j.joca.2026.12.007",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Vagusnervenstimulation bei Arthrose: Narrative Review zur Neuromodulation",
+    sum:"Narrative Review zur Rolle der Vagusnerv-Stimulation (VNS) bei Arthrose, die antiinflammatorische und analgetische Effekte durch die cholinergische antiinflammatorische Bahn vermittelt.",
+    result:"Die Autoren identifizierten Autonome Dysbalance als Merkmal von Arthrose und fassen auf, dass transkutane VNS (tVNS) therapeutisches Potenzial über neuroimmunologische Mechanismen bietet. Die Mechanismen bleiben teilweise hypothetisch, klinische Belege sind begrenzt.",
+    transfer:"Europäische Autoren (Frankreich, Deutschland), Mechanismus-fokussiert, Klinikübertragung offen."
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "28.12.2026";
+const RADAR_STAND = "31.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#muskel";
 const RADAR_EIGENES = 15;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-29", "2027-02-11"], ["2027-01-14"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-03-05"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-03-05", "2027-02-10", "2027-02-09", "2027-02-26", "2027-01-08"], [], []];
+const RADAR_FRISTEN = [["2026-12-31"], [], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-11", "2027-01-29"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-03-01", "2027-03-05", "2027-02-10", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "30.12.2026";
+const ZUL_STAND = "31.12.2026";
 const ZUL_EIGENE = 14;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 2;
