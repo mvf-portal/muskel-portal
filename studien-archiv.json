@@ -1,5 +1,96 @@
 [
  {
+  "pmid": "43258099",
+  "journal": "Knee Surg Sports Traumatol Arthrosc",
+  "year": "2026",
+  "author": "De Marziani L et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1002/ksa.70758",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Vergleichbare europäische Versorgungsrealität; randomisierte Studie mit langem Followup",
+  "title": "Knochenmarkskonzentrat vs. Hyaluronsäure bei Kniearthrose: beide Verfahren zeigen nach 5 Jahren ähnliche Ergebnisse",
+  "sum": "Randomisierte kontrollierte Studie mit 98 Knien (49 pro Gruppe), die BMAC-Injektion mit Hyaluronsäure über 5 Jahre verglich.",
+  "result": "Nach 5 Jahren war der Anteil fehlgeschlagener Behandlungen in der BMAC-Gruppe 53,1% und in der HA-Gruppe 63,3% (nicht signifikant); der Anteil mit IKDC MCID-Verbesserung lag bei 28,6% (BMAC) vs. 24,5% (HA). Beide Verfahren zeigten klinische Besserung bis 24 Monate, danach Rückgang zu Ausgangswerten.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255836",
+  "journal": "Clin Med Insights Arthritis Musculoskelet Disord",
+  "year": "2026",
+  "author": "Ibrahim T et al.",
+  "pubdate": "17.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1177/11795441261515100",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Metaanalyse europäischer und internationaler RCTs; arzneimitteltherapie bei RA",
+  "title": "Filgotinib verbessert Rheumatoide Arthritis, ACR20-Respons bei 100–200 mg signifikant",
+  "sum": "Systematische Übersicht und Metaanalyse von 6 randomisierten kontrollierten Studien zum JAK1-Inhibitor Filgotinib bei RA.",
+  "result": "Nach 12 Wochen: ACR20-Response unter Filgotinib vs. Kontrolle RR 1,57 (95% CI 1,33–1,87); Dosis-spezifisch signifikant bei 100 mg (RR 1,65) und 200 mg (RR 1,66), nicht bei 50 mg (RR 1,68, p nicht signifikant). HAQ-DI Verbesserung: MD –0,22 (95% CI –0,39 bis –0,05). Ernsthafte unerwünschte Ereignisse nicht signifikant erhöht (RR 1,27, 95% CI 0,83–1,93).",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254213",
+  "journal": "Osteoarthritis Cartilage",
+  "year": "2026",
+  "author": "Li J et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1016/j.joca.2026.12.016",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Experimentalmodell; identifiziert potentiellen therapeutischen Ansatz für metabolische Arthrose",
+  "title": "Zirkuläre RNA circMED13L treibt Arthrose unter metabolischem Stress voran",
+  "sum": "Experimentelle Studie an Zellkultur, Mausmodellen und Patientenknorpelproben, die circMED13L als Regulator bei stoffwechselgetriebener Arthrose identifiziert.",
+  "result": "circMED13L war bei Lipidstress hochreguliert und in Arthrose-Chondrozyten und adipösen Mausmodellen erhöht. Mechanismus: circMED13L blockiert PURA-Deubiquitinierung durch USP10, fördert PURA-Degradation und Knorpelzerstörung. AAV9-Silencing von circMED13L reduzierte OARSI-Scores um 2,67 Punkte (95% CI: 1,50–3,84, p<0,001).",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43253787",
+  "journal": "Musculoskelet Sci Pract",
+  "year": "2026",
+  "author": "de Amorim H et al.",
+  "pubdate": "28.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1016/j.msksp.2026.103727",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australien, vergleichbare Versorgungsrealität; identifiziert Anwendungspunkte für Trainingsadheränz",
+  "title": "Sechs Verhaltensmerkmale vorhersagen Trainingsbereitschaft bei Arthrose-Patienten",
+  "sum": "Querschnittsbefragung von 247 australischen Erwachsenen mit Knie- oder Hüftarthrose, die Faktoren der Absicht zur Trainingsteilnahme mittels Theoretical Domains Framework identifizierte.",
+  "result": "Sechs TDF-Domänen zeigten robuste positive Assoziationen mit Trainingsabsicht: Beliefs about Consequences, Behavioural Regulation, Beliefs about Capabilities, Knowledge, Skills, Environmental Context and Resources. Gemeinsame Modelle erreichten mittlere kreuzvalidierte R² von 0,47–0,48. Beliefs about Consequences und Behavioural Regulation zeigten besonders hohe Stabilitätsanforderungen.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43247062",
+  "journal": "Front Immunol",
+  "year": "2026",
+  "author": "Jakuszko K et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fimmu.2026.1973388",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polen und Deutschland, europäisches Gesundheitssystem; biomarkerbasierteLupusdokumentation",
+  "title": "GPCR-Autoantikörper bei Lupusnephritis mit Bindegewebsfibrose assoziiert",
+  "sum": "Querschnittstudie mit 95 SLE-Patienten (76,8% mit Lupusnephritis), die AT1R- und ETAR-Autoantikörper mit Nierenschädigung verglich.",
+  "result": "ETAR-Antikörper waren häufiger in der LN-Gruppe (80,8% vs. 54,6%, p=0,013); beide Antikörper zeigten höhere Konzentrationen bei LN. Interstitielle Fibrose trat auf in 78,1% der AT1R-positiven und 71,8% der ETAR-positiven Patienten, aber nur in 21,9% bzw. 28,1% der Negativen. Patienten mit beiden Antikörpern und Fibrose hatten signifikant schlechtere Nierenfunktion (p=0,006).",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43253525",
   "journal": "J Clin Rheumatol",
   "year": "2026",

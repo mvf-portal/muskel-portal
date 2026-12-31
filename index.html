@@ -2418,68 +2418,58 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "30. Dez. 2026, 05:27 Uhr";
+const SNAP_DATE = "31. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"J Clin Rheumatol", year:"2026", pmid:"43253525",
-    author:"Hashimoto T et al.", pubdate:"29.12.2026",
-    added:"29.12.2026", doi:"10.1097/RHU.0000000000002428",
+    journal:"Knee Surg Sports Traumatol Arthrosc", year:"2026", pmid:"43258099",
+    author:"De Marziani L et al.", pubdate:"30.12.2026",
+    added:"30.12.2026", doi:"10.1002/ksa.70758",
     pubtype:["Journal Article"], errata:[],
-    title:"Tocilizumab nach JAK-Inhibitor-Versagen: 47,6 % ACR20-Response nach 12 Wochen",
-    sum:"Prospektive multizentrische Beobachtungsstudie von 42 RA-Patienten, die von JAK-Inhibitoren auf subkutanes Tocilizumab wechselten; ACR-Response und Remission primäre Endpunkte.",
-    result:"ACR20-Response nach 12 Wochen 47,6 % (95%-CI 33,4–62,3 %), nach 52 Wochen 47,6 % (ACR50 38,1 %), CDAI-Remission 19,0 %. 52-Wochen-Retentionsrate 68,7 %. Höhere Baseline-Entzündungsmarker und CDAI assoziiert mit Response.",
-    transfer:"Japan, vergleichbares Rheumatologie-Setting; Praxisrelevanz für Sequenztherapie"
+    title:"Knochenmarkskonzentrat vs. Hyaluronsäure bei Kniearthrose: beide Verfahren zeigen nach 5 Jahren ähnliche Ergebnisse",
+    sum:"Randomisierte kontrollierte Studie mit 98 Knien (49 pro Gruppe), die BMAC-Injektion mit Hyaluronsäure über 5 Jahre verglich.",
+    result:"Nach 5 Jahren war der Anteil fehlgeschlagener Behandlungen in der BMAC-Gruppe 53,1% und in der HA-Gruppe 63,3% (nicht signifikant); der Anteil mit IKDC MCID-Verbesserung lag bei 28,6% (BMAC) vs. 24,5% (HA). Beide Verfahren zeigten klinische Besserung bis 24 Monate, danach Rückgang zu Ausgangswerten.",
+    transfer:"Vergleichbare europäische Versorgungsrealität; randomisierte Studie mit langem Followup"
   },
   {
-    journal:"Acta Orthop", year:"2026", pmid:"43253026",
-    author:"Skov TB et al.", pubdate:"28.12.2026",
-    added:"29.12.2026", doi:"10.2340/17453674.2026.47380",
-    pubtype:["Journal Article", "Validation Study"], errata:[],
-    title:"Datenqualität des Dänischen Hüftendoprothesenregisters: 99,5 % Konkordanz bei Implantatvariablen",
-    sum:"Validierung von 1.985 primären Hüftendoprothesen aus dem Dänischen Register gegen Originalunterlagen: Positive Predictive Value für Indikation, Lateralität und Implantatvariablen bestimmt.",
-    result:"PPV für primäre Hüft-TEP 99,5 % (95%-CI 99,1–99,8), für Indikation 92,5 %, für Implantatzusammensetzung 95–99 %. ASA-Score und BMI zeigten geringere Konkordanz (83,5 % bzw. 84,6 %). Registerqualität ist hoch und erlaubt valide Auswertungen zu Implantaten und Outcomes.",
-    transfer:"Dänemark, vergleichbares europäisches Registersystem; Modell für EPRD-Validierung"
-  },
-  {
-    journal:"J Orthop Sci", year:"2026", pmid:"43251403",
-    author:"Lin BH et al.", pubdate:"28.12.2026",
-    added:"28.12.2026", doi:"10.1016/j.jos.2026.12.003",
+    journal:"Osteoarthritis Cartilage", year:"2026", pmid:"43254213",
+    author:"Li J et al.", pubdate:"29.12.2026",
+    added:"29.12.2026", doi:"10.1016/j.joca.2026.12.016",
     pubtype:["Journal Article"], errata:[],
-    title:"Thermale vs. gepulste Radiofrequenzablation bei Kniearthrose: 3,0 Punkte Schmerzreduktion nach 6 Monaten",
-    sum:"Metaanalyse von 15 randomisierten Studien zu thermaler (TRFA/CRFA) und gepulster (PRFA) Radiofrequenzablation gegen Kontrolle bei Kniearthrose; standardisierte Mitteldifferenzen für Schmerz berechnet.",
-    result:"TRFA/CRFA reduzierte Schmerz stärker als PRFA: SMD bei 6 Monaten −3,00 (95%-CI −4,56 bis −1,45) vs. −0,47 (95%-CI −1,14 bis 0,19). TRFA/CRFA superior in allen Zeitfenstern. K/L-III-IV-Patienten profitierten bei CRFA stärker.",
-    transfer:"Metaanalyse internationaler RCTs; Effektivität beider Techniken belegt"
+    title:"Zirkuläre RNA circMED13L treibt Arthrose unter metabolischem Stress voran",
+    sum:"Experimentelle Studie an Zellkultur, Mausmodellen und Patientenknorpelproben, die circMED13L als Regulator bei stoffwechselgetriebener Arthrose identifiziert.",
+    result:"circMED13L war bei Lipidstress hochreguliert und in Arthrose-Chondrozyten und adipösen Mausmodellen erhöht. Mechanismus: circMED13L blockiert PURA-Deubiquitinierung durch USP10, fördert PURA-Degradation und Knorpelzerstörung. AAV9-Silencing von circMED13L reduzierte OARSI-Scores um 2,67 Punkte (95% CI: 1,50–3,84, p&lt;0,001).",
+    transfer:"Experimentalmodell; identifiziert potentiellen therapeutischen Ansatz für metabolische Arthrose"
   },
   {
-    journal:"J Am Acad Orthop Surg Glob Res Rev", year:"2026", pmid:"43251106",
-    author:"Navarro M et al.", pubdate:"01.12.2026",
-    added:"28.12.2026", doi:"10.5435/JAAOSGlobal-D-26-00183",
-    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
-    title:"Chatbot-gestützte Rehabilitation nach Reverse-Shoulder-TEP: Bessere ROM und Constant-Score nach 1 Jahr",
-    sum:"1-Jahres-Follow-up einer randomisierten Studie zu Chatbot-assistierter Heim-Rehabilitation (n=Intervention, n=Kontrolle mit Standard-Ambulantrehabilitation) nach Reverse-Shoulder-Arthroplastie.",
-    result:"Experimentalgruppe zeigte größere ROM-Verbesserung: Flexion 125° vs. 110°, Abduktion 79° vs. 72°. QuickDASH-Scores niedriger (besser), Constant-Scores höher. Zufriedenheit in beiden Gruppen hoch, aber Experimentalgruppe signifikant höher.",
-    transfer:"Spanien, universitäres Setting; digitale Versorgung reduziert Schwellenschwäche für Nachsorge"
-  },
-  {
-    journal:"Cureus", year:"2026", pmid:"43248629",
-    author:"Kapoor C et al.", pubdate:"25.11.2026",
-    added:"28.12.2026", doi:"10.7759/cureus.120277",
+    journal:"Musculoskelet Sci Pract", year:"2026", pmid:"43253787",
+    author:"de Amorim H et al.", pubdate:"28.12.2026",
+    added:"29.12.2026", doi:"10.1016/j.msksp.2026.103727",
     pubtype:["Journal Article"], errata:[],
-    title:"Öffnende Tibiakopfosteotomie bei Kniearthrose: VAS-Schmerz sinkt von 6,92 auf 0,66",
-    sum:"Prospektive Kohortenstudie von 30 Patienten (31–50 Jahre) mit medialkompartimentärer Gonarthrose (K/L II–III) nach medialer öffnender Osteotomie mit autologem Beckenkammspan; KSS und KOOS primäre Outcomes.",
-    result:"VAS-Schmerz präoperativ 6,92 ± 0,60 → 6 Monate 0,66 ± 0,55 (p&lt;0,0001). KSS stieg von 104,36 ± 12,21 auf 155,81 ± 14,92 (p&lt;0,0001), 93,3 % erreichten gutes/exzellentes KSS-Ergebnis. Varus-Korrektur 96,7 %. Komplikationen 10 % (Residualschmerz).",
-    transfer:"Indien, 30-Patient-Kohorte; Ergebnis zeigt Effekt, Vergleichsgruppe fehlt"
+    title:"Sechs Verhaltensmerkmale vorhersagen Trainingsbereitschaft bei Arthrose-Patienten",
+    sum:"Querschnittsbefragung von 247 australischen Erwachsenen mit Knie- oder Hüftarthrose, die Faktoren der Absicht zur Trainingsteilnahme mittels Theoretical Domains Framework identifizierte.",
+    result:"Sechs TDF-Domänen zeigten robuste positive Assoziationen mit Trainingsabsicht: Beliefs about Consequences, Behavioural Regulation, Beliefs about Capabilities, Knowledge, Skills, Environmental Context and Resources. Gemeinsame Modelle erreichten mittlere kreuzvalidierte R² von 0,47–0,48. Beliefs about Consequences und Behavioural Regulation zeigten besonders hohe Stabilitätsanforderungen.",
+    transfer:"Australien, vergleichbare Versorgungsrealität; identifiziert Anwendungspunkte für Trainingsadheränz"
   },
   {
-    journal:"Acta Orthop", year:"2026", pmid:"43253025",
-    author:"Van der Water L et al.", pubdate:"28.12.2026",
-    added:"29.12.2026", doi:"10.2340/17453674.2026.46988",
-    pubtype:["Journal Article", "Systematic Review", "Meta-Analysis"], errata:[],
-    title:"Zementierte Hüftschäfte: Composite-Beam-Stiele stabilisieren nach 1 Jahr, Taper-Slip-Stiele migrieren weiter",
-    sum:"Metaanalyse von 47 RSA-Studien mit 2.118 zementierten Hüftendoprothesen-Schäften zu Subsidence und Retroversion in verschiedenen Followup-Zeiträumen.",
-    result:"Composite-Beam-Stiele zeigten bei 2 Jahren mittlere Subsidence von 0,19 mm (95%-KI 0,12–0,26) und Retroversion von 0,56° (0,40–0,72), mit Stabilisierung nach 1 Jahr. Taper-Slip-Stiele migrierten deutlich mehr (Subsidence 1,10 mm, Retroversion 1,15°) und zeigten keine Stabilisierung. Resurfacing-Hüften hatten vernachlässigbare Migration. Unterschiede sind klinisch relevant für Langzeitstabilität und Revisionsrisiko.",
-    transfer:"Niederländische Klinikdaten, direkt auf deutsche Endoprothesenzentren übertragbar"
+    journal:"Clin Med Insights Arthritis Musculoskelet Disord", year:"2026", pmid:"43255836",
+    author:"Ibrahim T et al.", pubdate:"17.12.2026",
+    added:"30.12.2026", doi:"10.1177/11795441261515100",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Filgotinib verbessert Rheumatoide Arthritis, ACR20-Respons bei 100–200 mg signifikant",
+    sum:"Systematische Übersicht und Metaanalyse von 6 randomisierten kontrollierten Studien zum JAK1-Inhibitor Filgotinib bei RA.",
+    result:"Nach 12 Wochen: ACR20-Response unter Filgotinib vs. Kontrolle RR 1,57 (95% CI 1,33–1,87); Dosis-spezifisch signifikant bei 100 mg (RR 1,65) und 200 mg (RR 1,66), nicht bei 50 mg (RR 1,68, p nicht signifikant). HAQ-DI Verbesserung: MD –0,22 (95% CI –0,39 bis –0,05). Ernsthafte unerwünschte Ereignisse nicht signifikant erhöht (RR 1,27, 95% CI 0,83–1,93).",
+    transfer:"Metaanalyse europäischer und internationaler RCTs; arzneimitteltherapie bei RA"
+  },
+  {
+    journal:"Front Immunol", year:"2026", pmid:"43247062",
+    author:"Jakuszko K et al.", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fimmu.2026.1973388",
+    pubtype:["Journal Article"], errata:[],
+    title:"GPCR-Autoantikörper bei Lupusnephritis mit Bindegewebsfibrose assoziiert",
+    sum:"Querschnittstudie mit 95 SLE-Patienten (76,8% mit Lupusnephritis), die AT1R- und ETAR-Autoantikörper mit Nierenschädigung verglich.",
+    result:"ETAR-Antikörper waren häufiger in der LN-Gruppe (80,8% vs. 54,6%, p=0,013); beide Antikörper zeigten höhere Konzentrationen bei LN. Interstitielle Fibrose trat auf in 78,1% der AT1R-positiven und 71,8% der ETAR-positiven Patienten, aber nur in 21,9% bzw. 28,1% der Negativen. Patienten mit beiden Antikörpern und Fibrose hatten signifikant schlechtere Nierenfunktion (p=0,006).",
+    transfer:"Polen und Deutschland, europäisches Gesundheitssystem; biomarkerbasierteLupusdokumentation"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2504,7 +2494,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "30.12.2026";
+const NEWS_STAND = "31.12.2026";
 const NEWS = [
   {titel:"Mindestmengen bei Kinderchirurgie: IQWiG schließt drei Projekte ab", datum:"2026-12-17", url:"https://www.monitor-versorgungsforschung.de/news/mindestmengen-bei-kinderchirurgie-iqwig-schliesst-drei-projekte-ab/"},
   {titel:"DMP Rheumatoide Arthritis aktualisiert: Rheuma-Liga fordert Verträge", datum:"2026-12-03", url:"https://www.monitor-versorgungsforschung.de/news/dmp-rheumatoide-arthritis-aktualisiert-rheuma-liga-fordert-vertraege/"},

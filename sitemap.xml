@@ -1,12 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://muskel.m-vf.de/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://muskel.m-vf.de/studie/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://muskel.m-vf.de/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://muskel.m-vf.de/studie/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://muskel.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://muskel.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://muskel.m-vf.de/studienfinder.html</loc></url>
 <url><loc>https://muskel.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://muskel.m-vf.de/studie/43258099/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://muskel.m-vf.de/studie/43255836/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://muskel.m-vf.de/studie/43254213/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://muskel.m-vf.de/studie/43253787/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://muskel.m-vf.de/studie/43247062/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://muskel.m-vf.de/studie/43253525/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://muskel.m-vf.de/studie/43253026/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://muskel.m-vf.de/studie/43253025/</loc><lastmod>2026-12-30</lastmod></url>
